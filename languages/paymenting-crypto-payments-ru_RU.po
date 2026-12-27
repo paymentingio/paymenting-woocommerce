@@ -1,0 +1,416 @@
+# Russian translation of Paymenting Crypto Payments
+msgid ""
+msgstr ""
+"Project-Id-Version: Paymenting Crypto Payments 2.3.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 1 : 2);\n"
+"X-Domain: paymenting-crypto-payments\n"
+
+#. translators: %s: time difference
+msgid "%s ago"
+msgstr "%s назад"
+
+#. translators: %s: percentage
+msgid "%s%% of the invoice"
+msgstr "%s%% от суммы счёта"
+
+#. translators: %s: estimated return time
+msgid "(expected back: %s)"
+msgstr "(ожидаемое время восстановления: %s)"
+
+msgid ", by %s"
+msgstr ", пользователь: %s"
+
+msgid "API key"
+msgstr "Ключ API"
+
+#. translators: Plugin description
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies in WooCommerce through the Paymenting gateway. Works with both the classic and the block checkout."
+msgstr "Принимайте USDT, TRX, BTC и другие криптовалюты в WooCommerce через шлюз Paymenting. Работает как с классическим, так и с блочным оформлением заказа."
+
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies through the Paymenting gateway. The customer pays on a secure Paymenting page and the order is updated automatically."
+msgstr "Принимайте USDT, TRX, BTC и другие криптовалюты через шлюз Paymenting. Покупатель оплачивает заказ на защищённой странице Paymenting, а заказ обновляется автоматически."
+
+msgid "Accept crypto payments"
+msgstr "Принимать платежи в криптовалюте"
+
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgid "Amount"
+msgstr "Сумма"
+
+msgid "Back to the payment page"
+msgstr "Вернуться на страницу оплаты"
+
+msgid "Check now"
+msgstr "Проверить сейчас"
+
+msgid "Completed"
+msgstr "Выполнен"
+
+msgid "Confirming on the blockchain"
+msgstr "Подтверждается в блокчейне"
+
+msgid "Connected to the gateway (site: %s)."
+msgstr "Подключено к шлюзу (сайт: %s)."
+
+msgid "Connected to the gateway."
+msgstr "Подключено к шлюзу."
+
+msgid "Connection"
+msgstr "Подключение"
+
+msgid "Could not connect to the gateway:"
+msgstr "Не удалось подключиться к шлюзу:"
+
+msgid "Could not reach the payment gateway. Please try again in a moment."
+msgstr "Не удалось связаться с платёжным шлюзом. Пожалуйста, повторите попытку чуть позже."
+
+msgid "Cryptocurrency"
+msgstr "Криптовалюта"
+
+msgid "Customer chooses"
+msgstr "Выбирает покупатель"
+
+msgid "Debug log"
+msgstr "Журнал отладки"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Enter the API key and the secret key. Until then the payment method is hidden at checkout."
+msgstr "Введите ключ API и секретный ключ. До этого способ оплаты скрыт при оформлении заказа."
+
+msgid "Every five minutes (Paymenting)"
+msgstr "Каждые пять минут (Paymenting)"
+
+msgid "Expired"
+msgstr "Истёк"
+
+msgid "Failed"
+msgstr "Не удался"
+
+msgid "Gateway URL"
+msgstr "URL шлюза"
+
+msgid "Invoice"
+msgstr "Счёт"
+
+msgid "Last check"
+msgstr "Последняя проверка"
+
+msgid "Late payment — decide in the panel"
+msgstr "Поздний платёж — решите в панели"
+
+msgid "Leave as is unless Paymenting support tells you otherwise."
+msgstr "Не меняйте, если служба поддержки Paymenting не сообщила иное."
+
+msgid "Leave on \"Customer chooses\" to let the customer pick any currency enabled for your site."
+msgstr "Оставьте «Выбирает покупатель», чтобы покупатель мог выбрать любую валюту, включённую для вашего сайта."
+
+msgid "Logo"
+msgstr "Логотип"
+
+msgid "No invoice has been created for this order yet."
+msgstr "Для этого заказа ещё не создан счёт."
+
+msgid "Open in panel"
+msgstr "Открыть в панели"
+
+msgid "Open the payment page"
+msgstr "Открыть страницу оплаты"
+
+#. translators: 1: order number, 2: site name
+msgid "Order %1$s at %2$s"
+msgstr "Заказ %1$s в магазине %2$s"
+
+msgid "Order not found."
+msgstr "Заказ не найден."
+
+msgid "Order status once the payment is confirmed on the blockchain."
+msgstr "Статус заказа после подтверждения оплаты в блокчейне."
+
+msgid "Paid"
+msgstr "Оплачен"
+
+msgid "Partly paid"
+msgstr "Оплачен частично"
+
+msgid "Pay again"
+msgstr "Оплатить снова"
+
+msgid "Pay securely with USDT, TRX, BTC and other cryptocurrencies. You will be taken to the Paymenting payment page."
+msgstr "Безопасная оплата в USDT, TRX, BTC и других криптовалютах. Вы будете перенаправлены на страницу оплаты Paymenting."
+
+msgid "Pay with crypto"
+msgstr "Оплата криптовалютой"
+
+msgid "Payment"
+msgstr "Оплата"
+
+msgid "Payment page"
+msgstr "Страница оплаты"
+
+msgid "Payment page language"
+msgstr "Язык страницы оплаты"
+
+msgid "Payment window (minutes)"
+msgstr "Время на оплату (минуты)"
+
+#. translators: %s: error
+msgid "Paymenting check failed: %s"
+msgstr "Ошибка проверки Paymenting: %s"
+
+msgid "Paymenting needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Для работы Paymenting требуется WooCommerce. Сначала установите и активируйте WooCommerce."
+
+msgid "Paymenting payment"
+msgstr "Оплата через Paymenting"
+
+msgid "Paymenting — Crypto"
+msgstr "Paymenting — криптовалюта"
+
+#. translators: Plugin name
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting — криптоплатежи для WooCommerce"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: a late payment of %s arrived after the invoice expired. It is not counted yet — accept it at the current rate or refund it in the Paymenting panel."
+msgstr "Paymenting: поздний платёж на %s поступил после истечения срока счёта. Он пока не учтён — примите его по текущему курсу или верните в панели Paymenting."
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: a new deposit of %1$s reached this order's old payment address (invoice %2$s). It waits to be accepted or refunded in the Paymenting panel; the order status was not changed."
+msgstr "Paymenting: новое поступление на %1$s пришло на старый платёжный адрес этого заказа (счёт %2$s). Оно ожидает принятия или возврата в панели Paymenting; статус заказа не изменён."
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: a repeat deposit of %1$s to this order's payment address was confirmed. Transaction: %2$s — the order status was not changed."
+msgstr "Paymenting: повторное поступление на %1$s на платёжный адрес этого заказа подтверждено. Транзакция: %2$s — статус заказа не изменён."
+
+#. translators: 1: paid amount and currency, 2: expected amount and currency
+msgid "Paymenting: an invoice was paid, but its amount (%1$s) does not match this order (%2$s). The order was not marked as paid — check it by hand."
+msgstr "Paymenting: счёт оплачен, но его сумма (%1$s) не совпадает с суммой заказа (%2$s). Заказ не отмечен как оплаченный — проверьте его вручную."
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: another invoice of this already-paid order was also paid (%1$s, invoice %2$s). The customer may have paid twice — check the Paymenting panel."
+msgstr "Paymenting: оплачен ещё один счёт этого уже оплаченного заказа (%1$s, счёт %2$s). Возможно, покупатель заплатил дважды — проверьте панель Paymenting."
+
+#. translators: 1: invoice id, 2: amount and currency
+msgid "Paymenting: invoice %1$s created for %2$s. Waiting for the customer to pay."
+msgstr "Paymenting: счёт %1$s создан на %2$s. Ожидается оплата от покупателя."
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: payment confirmed — %1$s. Transaction: %2$s"
+msgstr "Paymenting: оплата подтверждена — %1$s. Транзакция: %2$s"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: payment of %s seen on the blockchain — waiting for network confirmations."
+msgstr "Paymenting: платёж на %s обнаружен в блокчейне — ожидаются подтверждения сети."
+
+#. translators: 1: status, 2: amount with symbol
+msgid "Paymenting: status \"%1$s\" received for a repeat deposit of %2$s."
+msgstr "Paymenting: получен статус «%1$s» для повторного поступления на %2$s."
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s) and the shortfall was accepted in the Paymenting panel."
+msgstr "Paymenting: покупатель отправил меньше суммы счёта (%1$s из %2$s), недоплата принята в панели Paymenting."
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s). Waiting for the rest; the shortfall can also be accepted in the Paymenting panel."
+msgstr "Paymenting: покупатель отправил меньше суммы счёта (%1$s из %2$s). Ожидается остаток; недоплату также можно принять в панели Paymenting."
+
+#. translators: %s: error message
+msgid "Paymenting: the invoice could not be created — %s"
+msgstr "Paymenting: не удалось создать счёт — %s"
+
+#. translators: %s: received amount with symbol
+msgid "Paymenting: the invoice expired after a partial payment of %s. Decide in the Paymenting panel whether to accept it."
+msgstr "Paymenting: срок счёта истёк после частичной оплаты на %s. Решите в панели Paymenting, принимать ли её."
+
+msgid "Paymenting: the invoice expired without payment."
+msgstr "Paymenting: срок счёта истёк без оплаты."
+
+#. translators: 1: amount with symbol, 2: address, 3: refund status
+msgid "Paymenting: the late payment is being refunded to the sender — %1$s to %2$s (status: %3$s)."
+msgstr "Paymenting: поздний платёж возвращается отправителю — %1$s на адрес %2$s (статус: %3$s)."
+
+msgid "Paymenting: the late payment was accepted (its current value was not reported)."
+msgstr "Paymenting: поздний платёж принят (его текущая стоимость не сообщена)."
+
+#. translators: 1: fiat value, 2: currency, 3: share of the invoice, 4: rate in USD, 5: who accepted it
+msgid "Paymenting: the late payment was accepted at the current rate — worth %1$s %2$s (%3$s). Rate: %4$s USD%5$s"
+msgstr "Paymenting: поздний платёж принят по текущему курсу — стоимость %1$s %2$s (%3$s). Курс: %4$s USD%5$s"
+
+msgid "Paymenting: the order was checked with the gateway."
+msgstr "Paymenting: заказ проверен через платёжный шлюз."
+
+msgid "Paymenting: the payment failed."
+msgstr "Paymenting: платёж не удался."
+
+msgid "Paymenting: the payment was refunded to the sender."
+msgstr "Paymenting: платёж возвращён отправителю."
+
+msgid "Processing"
+msgstr "Обработка"
+
+msgid "Received"
+msgstr "Получено"
+
+msgid "Refresh status"
+msgstr "Обновить статус"
+
+msgid "Refunded"
+msgstr "Возвращён"
+
+msgid "Same as the store"
+msgstr "Как в магазине"
+
+msgid "Secret key"
+msgstr "Секретный ключ"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Show the Paymenting logo next to the title"
+msgstr "Показывать логотип Paymenting рядом с заголовком"
+
+msgid "Shown to the customer at checkout."
+msgstr "Отображается покупателю при оформлении заказа."
+
+msgid "Starts with pk_."
+msgstr "Начинается с pk_."
+
+msgid "Starts with sk_. Used to check that notifications really come from the gateway. Never shown to anyone."
+msgstr "Начинается с sk_. Используется для проверки того, что уведомления действительно приходят от шлюза. Никому не показывается."
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Status after payment"
+msgstr "Статус после оплаты"
+
+msgid "Take the keys from the Paymenting panel → My websites → your site. The site must be approved first."
+msgstr "Возьмите ключи в панели Paymenting → Мои сайты → ваш сайт. Сначала сайт должен быть одобрен."
+
+msgid "The API key is not set."
+msgstr "Ключ API не указан."
+
+msgid "The amount received is less than the invoice. Please send the rest from the payment page."
+msgstr "Полученная сумма меньше суммы счёта. Пожалуйста, отправьте остаток со страницы оплаты."
+
+msgid "The gateway URL is not set."
+msgstr "URL шлюза не указан."
+
+msgid "The gateway is in maintenance:"
+msgstr "Шлюз на техническом обслуживании:"
+
+msgid "The gateway response could not be read (HTTP %d)."
+msgstr "Не удалось прочитать ответ шлюза (HTTP %d)."
+
+msgid "The gateway response was incomplete. Please contact the store."
+msgstr "Ответ шлюза неполный. Пожалуйста, свяжитесь с магазином."
+
+msgid "The invoice expires after this time and the order is cancelled. Money that arrives later waits in the panel to be accepted or refunded."
+msgstr "По истечении этого времени срок счёта истекает, а заказ отменяется. Средства, поступившие позже, ожидают в панели принятия или возврата."
+
+msgid "The order amount is above the maximum for crypto payment. Please choose another payment method."
+msgstr "Сумма заказа выше максимальной для оплаты криптовалютой. Пожалуйста, выберите другой способ оплаты."
+
+msgid "The order amount is below the minimum for crypto payment. Please choose another payment method."
+msgstr "Сумма заказа ниже минимальной для оплаты криптовалютой. Пожалуйста, выберите другой способ оплаты."
+
+msgid "The payment gateway is busy right now. Please try again in a minute."
+msgstr "Платёжный шлюз сейчас перегружен. Пожалуйста, повторите попытку через минуту."
+
+msgid "The payment gateway is temporarily unavailable."
+msgstr "Платёжный шлюз временно недоступен."
+
+msgid "This order has no Paymenting invoice."
+msgstr "У этого заказа нет счёта Paymenting."
+
+msgid "This payment has expired. If you still want the order, you can pay it again."
+msgstr "Срок этого платежа истёк. Если заказ вам всё ещё нужен, вы можете оплатить его снова."
+
+msgid "This store currency cannot be paid with crypto."
+msgstr "Валюту этого магазина нельзя оплатить криптовалютой."
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "Transaction"
+msgstr "Транзакция"
+
+msgid "Transaction:"
+msgstr "Транзакция:"
+
+msgid "Turn on only while troubleshooting. See WooCommerce → Status → Logs (source \"cryptogate\")."
+msgstr "Включайте только на время диагностики. См. WooCommerce → Статус → Журналы (источник «cryptogate»)."
+
+msgid "Unknown error from the gateway."
+msgstr "Неизвестная ошибка шлюза."
+
+msgid "Waiting for currency choice"
+msgstr "Ожидается выбор валюты"
+
+msgid "Waiting for payment"
+msgstr "Ожидается оплата"
+
+msgid "We have received your crypto payment and are waiting for network confirmations. You will get another email once it is confirmed."
+msgstr "Мы получили ваш криптоплатёж и ожидаем подтверждений сети. Когда он будет подтверждён, вы получите ещё одно письмо."
+
+msgid "We have seen your payment. It is waiting for network confirmations — this page updates when it is confirmed, and you will also get an email."
+msgstr "Мы видим ваш платёж. Он ожидает подтверждений сети — эта страница обновится после подтверждения, и вы также получите письмо."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL of this store: %s — you do not need to enter it anywhere, the plugin sends it with every payment."
+msgstr "URL вебхука этого магазина: %s — его не нужно никуда вводить, плагин передаёт его с каждым платежом."
+
+msgid "WooCommerce default (Processing, or Completed for virtual downloads)"
+msgstr "По умолчанию WooCommerce («Обработка» или «Выполнен» для виртуальных скачиваемых товаров)"
+
+msgid "Write details to the WooCommerce log"
+msgstr "Записывать подробности в журнал WooCommerce"
+
+msgid "You are not allowed to do this."
+msgstr "У вас нет прав на это действие."
+
+msgid "Your crypto payment is confirmed. Thank you!"
+msgstr "Ваш криптоплатёж подтверждён. Спасибо!"
+
+msgid "Your order will be processed once your crypto payment is confirmed."
+msgstr "Ваш заказ будет обработан после подтверждения криптоплатежа."
+
+msgid "Your payment has not been confirmed yet. If you have already sent it, confirmation can take a few minutes."
+msgstr "Ваш платёж ещё не подтверждён. Если вы уже отправили его, подтверждение может занять несколько минут."
+
+#. translators: 1: store currency, 2: supported currencies
+msgid "Your store currency (%1$s) is not supported, so this payment method is hidden at checkout. Supported: %2$s."
+msgstr "Валюта вашего магазина (%1$s) не поддерживается, поэтому этот способ оплаты скрыт при оформлении заказа. Поддерживаются: %2$s."
+
+msgid "Your store does not use HTTPS. The gateway may refuse its webhook URL; payments are still picked up by the background check every few minutes."
+msgstr "Ваш магазин не использует HTTPS. Шлюз может отклонить URL его вебхука; платежи всё равно будут обнаружены фоновой проверкой каждые несколько минут."
+
+msgid "share of the invoice unknown"
+msgstr "доля от суммы счёта неизвестна"
+
+
+msgid "Another copy of the Paymenting plugin (an older version in a different folder) is still active. Deactivate and delete it; this version keeps your settings."
+msgstr "Другая копия плагина Paymenting (старая версия в другой папке) всё ещё активна. Отключите и удалите её — эта версия сохраняет ваши настройки."
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting — криптоплатежи"
+
+msgid "Support"
+msgstr "Поддержка"
+
+msgid "When a customer pays with cryptocurrency, the order number, order amount and currency, and the customer's name and email address are sent to Paymenting (paymenting.io) to create the payment. The customer then pays on the Paymenting payment page. Paymenting's privacy policy: https://paymenting.io/privacy"
+msgstr "Когда покупатель платит криптовалютой, номер заказа, сумма и валюта заказа, а также имя и адрес электронной почты покупателя передаются в Paymenting (paymenting.io) для создания платежа. Затем покупатель оплачивает заказ на платёжной странице Paymenting. Политика конфиденциальности Paymenting: https://paymenting.io/privacy"

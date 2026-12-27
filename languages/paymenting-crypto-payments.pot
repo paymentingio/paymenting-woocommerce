@@ -1,0 +1,535 @@
+# Paymenting Crypto Payments
+msgid ""
+msgstr ""
+"Project-Id-Version: Paymenting Crypto Payments 2.3.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: paymenting-crypto-payments\n"
+
+#. translators: %s: time difference
+#: includes/class-cryptogate-admin.php:94
+msgid "%s ago"
+msgstr ""
+
+#. translators: %s: percentage
+#: includes/class-cryptogate-order-sync.php:618
+msgid "%s%% of the invoice"
+msgstr ""
+
+#. translators: %s: estimated return time
+#: includes/class-cryptogate-api.php:170
+msgid "(expected back: %s)"
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:634
+msgid ", by %s"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:230
+msgid "API key"
+msgstr ""
+
+#: paymenting-crypto-payments.php (Description)
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies in WooCommerce through the Paymenting gateway. Works with both the classic and the block checkout."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:80
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies through the Paymenting gateway. The customer pays on a secure Paymenting page and the order is updated automatically."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:201
+msgid "Accept crypto payments"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:294
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:82
+msgid "Amount"
+msgstr ""
+
+#: paymenting-crypto-payments.php:50
+msgid "Another copy of the Paymenting plugin (an older version in a different folder) is still active. Deactivate and delete it; this version keeps your settings."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:837
+msgid "Back to the payment page"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:116
+msgid "Check now"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:276
+msgid "Completed"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:182
+msgid "Confirming on the blockchain"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:423
+msgid "Connected to the gateway (site: %s)."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:424
+msgid "Connected to the gateway."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:225
+msgid "Connection"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:413
+msgid "Could not connect to the gateway:"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:643
+msgid "Could not reach the payment gateway. Please try again in a moment."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:253
+msgid "Cryptocurrency"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:318
+msgid "Customer chooses"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:303
+msgid "Debug log"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:212
+msgid "Description"
+msgstr ""
+
+#: paymenting-crypto-payments.php:233
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:199
+msgid "Enable"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:400
+msgid "Enter the API key and the secret key. Until then the payment method is hidden at checkout."
+msgstr ""
+
+#: paymenting-crypto-payments.php:264
+msgid "Every five minutes (Paymenting)"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:185
+msgid "Expired"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:186
+msgid "Failed"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:242
+msgid "Gateway URL"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:80
+msgid "Invoice"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:93
+msgid "Last check"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:187
+msgid "Late payment — decide in the panel"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:245
+msgid "Leave as is unless Paymenting support tells you otherwise."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:257
+msgid "Leave on \"Customer chooses\" to let the customer pick any currency enabled for your site."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:218
+msgid "Logo"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:65
+msgid "No invoice has been created for this order yet."
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:119
+msgid "Open in panel"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:879
+msgid "Open the payment page"
+msgstr ""
+
+#. translators: 1: order number, 2: site name
+#: includes/class-cryptogate-wc-gateway.php:486
+msgid "Order %1$s at %2$s"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:141 includes/class-cryptogate-wc-gateway.php:468
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:278
+msgid "Order status once the payment is confirmed on the blockchain."
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:184
+msgid "Paid"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:183
+msgid "Partly paid"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:820
+msgid "Pay again"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:214
+msgid "Pay securely with USDT, TRX, BTC and other cryptocurrencies. You will be taken to the Paymenting payment page."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:208
+msgid "Pay with crypto"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:249
+msgid "Payment"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:122
+msgid "Payment page"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:281
+msgid "Payment page language"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:260
+msgid "Payment window (minutes)"
+msgstr ""
+
+#: paymenting-crypto-payments.php (Plugin Name)
+msgid "Paymenting Crypto Payments"
+msgstr ""
+
+#. translators: %s: error
+#: includes/class-cryptogate-admin.php:146
+msgid "Paymenting check failed: %s"
+msgstr ""
+
+#: paymenting-crypto-payments.php:129
+msgid "Paymenting needs WooCommerce. Please install and activate WooCommerce first."
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:47
+msgid "Paymenting payment"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:79
+msgid "Paymenting — Crypto"
+msgstr ""
+
+#. translators: %s: amount with symbol
+#: includes/class-cryptogate-order-sync.php:297
+msgid "Paymenting: a late payment of %s arrived after the invoice expired. It is not counted yet — accept it at the current rate or refund it in the Paymenting panel."
+msgstr ""
+
+#. translators: 1: amount with symbol, 2: invoice id
+#: includes/class-cryptogate-order-sync.php:380
+msgid "Paymenting: a new deposit of %1$s reached this order's old payment address (invoice %2$s). It waits to be accepted or refunded in the Paymenting panel; the order status was not changed."
+msgstr ""
+
+#. translators: 1: amount with symbol, 2: transaction hash
+#: includes/class-cryptogate-order-sync.php:410
+msgid "Paymenting: a repeat deposit of %1$s to this order's payment address was confirmed. Transaction: %2$s — the order status was not changed."
+msgstr ""
+
+#. translators: 1: paid amount and currency, 2: expected amount and currency
+#: includes/class-cryptogate-order-sync.php:228
+msgid "Paymenting: an invoice was paid, but its amount (%1$s) does not match this order (%2$s). The order was not marked as paid — check it by hand."
+msgstr ""
+
+#. translators: 1: amount with symbol, 2: invoice id
+#: includes/class-cryptogate-order-sync.php:206
+msgid "Paymenting: another invoice of this already-paid order was also paid (%1$s, invoice %2$s). The customer may have paid twice — check the Paymenting panel."
+msgstr ""
+
+#. translators: 1: invoice id, 2: amount and currency
+#: includes/class-cryptogate-wc-gateway.php:550
+msgid "Paymenting: invoice %1$s created for %2$s. Waiting for the customer to pay."
+msgstr ""
+
+#. translators: 1: amount with symbol, 2: transaction hash
+#: includes/class-cryptogate-order-sync.php:239
+msgid "Paymenting: payment confirmed — %1$s. Transaction: %2$s"
+msgstr ""
+
+#. translators: %s: amount with symbol
+#: includes/class-cryptogate-order-sync.php:274
+msgid "Paymenting: payment of %s seen on the blockchain — waiting for network confirmations."
+msgstr ""
+
+#. translators: 1: status, 2: amount with symbol
+#: includes/class-cryptogate-order-sync.php:392
+msgid "Paymenting: status \"%1$s\" received for a repeat deposit of %2$s."
+msgstr ""
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+#: includes/class-cryptogate-order-sync.php:249
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s) and the shortfall was accepted in the Paymenting panel."
+msgstr ""
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+#: includes/class-cryptogate-order-sync.php:283
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s). Waiting for the rest; the shortfall can also be accepted in the Paymenting panel."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-cryptogate-wc-gateway.php:621
+msgid "Paymenting: the invoice could not be created — %s"
+msgstr ""
+
+#. translators: %s: received amount with symbol
+#: includes/class-cryptogate-order-sync.php:316
+msgid "Paymenting: the invoice expired after a partial payment of %s. Decide in the Paymenting panel whether to accept it."
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:322
+msgid "Paymenting: the invoice expired without payment."
+msgstr ""
+
+#. translators: 1: amount with symbol, 2: address, 3: refund status
+#: includes/class-cryptogate-order-sync.php:649
+msgid "Paymenting: the late payment is being refunded to the sender — %1$s to %2$s (status: %3$s)."
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:613
+msgid "Paymenting: the late payment was accepted (its current value was not reported)."
+msgstr ""
+
+#. translators: 1: fiat value, 2: currency, 3: share of the invoice, 4: rate in USD, 5: who accepted it
+#: includes/class-cryptogate-order-sync.php:627
+msgid "Paymenting: the late payment was accepted at the current rate — worth %1$s %2$s (%3$s). Rate: %4$s USD%5$s"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:147
+msgid "Paymenting: the order was checked with the gateway."
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:328
+msgid "Paymenting: the payment failed."
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:333
+msgid "Paymenting: the payment was refunded to the sender."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:275
+msgid "Processing"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:86
+msgid "Received"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:839
+msgid "Refresh status"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:188
+msgid "Refunded"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:285
+msgid "Same as the store"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:236
+msgid "Secret key"
+msgstr ""
+
+#: paymenting-crypto-payments.php:214
+msgid "Settings"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:220
+msgid "Show the Paymenting logo next to the title"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:207
+msgid "Shown to the customer at checkout."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:232
+msgid "Starts with pk_."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:238
+msgid "Starts with sk_. Used to check that notifications really come from the gateway. Never shown to anyone."
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:81
+msgid "Status"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:270
+msgid "Status after payment"
+msgstr ""
+
+#: paymenting-crypto-payments.php:234
+msgid "Support"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:227
+msgid "Take the keys from the Paymenting panel → My websites → your site. The site must be approved first."
+msgstr ""
+
+#: includes/class-cryptogate-api.php:114
+msgid "The API key is not set."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:830
+msgid "The amount received is less than the invoice. Please send the rest from the payment page."
+msgstr ""
+
+#: includes/class-cryptogate-api.php:110
+msgid "The gateway URL is not set."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:412
+msgid "The gateway is in maintenance:"
+msgstr ""
+
+#: includes/class-cryptogate-api.php:158
+msgid "The gateway response could not be read (HTTP %d)."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:520
+msgid "The gateway response was incomplete. Please contact the store."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:267
+msgid "The invoice expires after this time and the order is cancelled. Money that arrives later waits in the panel to be accepted or refunded."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:635
+msgid "The order amount is above the maximum for crypto payment. Please choose another payment method."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:632
+msgid "The order amount is below the minimum for crypto payment. Please choose another payment method."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:640
+msgid "The payment gateway is busy right now. Please try again in a minute."
+msgstr ""
+
+#: includes/class-cryptogate-api.php:166
+msgid "The payment gateway is temporarily unavailable."
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:148
+msgid "This order has no Paymenting invoice."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:816
+msgid "This payment has expired. If you still want the order, you can pay it again."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:475
+msgid "This store currency cannot be paid with crypto."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:205
+msgid "Title"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:90
+msgid "Transaction"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:805
+msgid "Transaction:"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:307
+msgid "Turn on only while troubleshooting. See WooCommerce → Status → Logs (source \"cryptogate\")."
+msgstr ""
+
+#: includes/class-cryptogate-api.php:184
+msgid "Unknown error from the gateway."
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:180
+msgid "Waiting for currency choice"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:181
+msgid "Waiting for payment"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:865
+msgid "We have received your crypto payment and are waiting for network confirmations. You will get another email once it is confirmed."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:828
+msgid "We have seen your payment. It is waiting for network confirmations — this page updates when it is confirmed, and you will also get an email."
+msgstr ""
+
+#. translators: %s: webhook URL
+#: includes/class-cryptogate-wc-gateway.php:297
+msgid "Webhook URL of this store: %s — you do not need to enter it anywhere, the plugin sends it with every payment."
+msgstr ""
+
+#: paymenting-crypto-payments.php:250
+msgid "When a customer pays with cryptocurrency, the order number, order amount and currency, and the customer's name and email address are sent to Paymenting (paymenting.io) to create the payment. The customer then pays on the Paymenting payment page. Paymenting's privacy policy: https://paymenting.io/privacy"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:274
+msgid "WooCommerce default (Processing, or Completed for virtual downloads)"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:305
+msgid "Write details to the WooCommerce log"
+msgstr ""
+
+#: includes/class-cryptogate-admin.php:136
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:801
+msgid "Your crypto payment is confirmed. Thank you!"
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:868
+msgid "Your order will be processed once your crypto payment is confirmed."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:832
+msgid "Your payment has not been confirmed yet. If you have already sent it, confirmation can take a few minutes."
+msgstr ""
+
+#. translators: 1: store currency, 2: supported currencies
+#: includes/class-cryptogate-wc-gateway.php:389
+msgid "Your store currency (%1$s) is not supported, so this payment method is hidden at checkout. Supported: %2$s."
+msgstr ""
+
+#: includes/class-cryptogate-wc-gateway.php:432
+msgid "Your store does not use HTTPS. The gateway may refuse its webhook URL; payments are still picked up by the background check every few minutes."
+msgstr ""
+
+#: includes/class-cryptogate-order-sync.php:622
+msgid "share of the invoice unknown"
+msgstr ""
+

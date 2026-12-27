@@ -1,0 +1,416 @@
+# Urdu translation of Paymenting Crypto Payments
+msgid ""
+msgstr ""
+"Project-Id-Version: Paymenting Crypto Payments 2.3.0\n"
+"Language: ur\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: paymenting-crypto-payments\n"
+
+#. translators: %s: time difference
+msgid "%s ago"
+msgstr "%s پہلے"
+
+#. translators: %s: percentage
+msgid "%s%% of the invoice"
+msgstr "انوائس کا %s%%"
+
+#. translators: %s: estimated return time
+msgid "(expected back: %s)"
+msgstr "(متوقع بحالی: %s)"
+
+msgid ", by %s"
+msgstr "، %s کی جانب سے"
+
+msgid "API key"
+msgstr "API کلید"
+
+#. translators: Plugin description
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies in WooCommerce through the Paymenting gateway. Works with both the classic and the block checkout."
+msgstr "Paymenting گیٹ وے کے ذریعے WooCommerce میں USDT، TRX، BTC اور دیگر کرپٹو کرنسیاں قبول کریں۔ کلاسک اور بلاک چیک آؤٹ دونوں کے ساتھ کام کرتا ہے۔"
+
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies through the Paymenting gateway. The customer pays on a secure Paymenting page and the order is updated automatically."
+msgstr "Paymenting گیٹ وے کے ذریعے USDT، TRX، BTC اور دیگر کرپٹو کرنسیاں قبول کریں۔ گاہک ایک محفوظ Paymenting صفحے پر ادائیگی کرتا ہے اور آرڈر خودکار طور پر اپ ڈیٹ ہو جاتا ہے۔"
+
+msgid "Accept crypto payments"
+msgstr "کرپٹو ادائیگیاں قبول کریں"
+
+msgid "Advanced"
+msgstr "ایڈوانسڈ"
+
+msgid "Amount"
+msgstr "رقم"
+
+msgid "Back to the payment page"
+msgstr "ادائیگی کے صفحے پر واپس جائیں"
+
+msgid "Check now"
+msgstr "ابھی جانچیں"
+
+msgid "Completed"
+msgstr "مکمل"
+
+msgid "Confirming on the blockchain"
+msgstr "بلاک چین پر تصدیق ہو رہی ہے"
+
+msgid "Connected to the gateway (site: %s)."
+msgstr "گیٹ وے سے منسلک ہو گیا (سائٹ: %s)۔"
+
+msgid "Connected to the gateway."
+msgstr "گیٹ وے سے منسلک ہو گیا۔"
+
+msgid "Connection"
+msgstr "کنکشن"
+
+msgid "Could not connect to the gateway:"
+msgstr "گیٹ وے سے رابطہ نہیں ہو سکا:"
+
+msgid "Could not reach the payment gateway. Please try again in a moment."
+msgstr "ادائیگی گیٹ وے تک رسائی نہیں ہو سکی۔ براہِ کرم تھوڑی دیر بعد دوبارہ کوشش کریں۔"
+
+msgid "Cryptocurrency"
+msgstr "کرپٹو کرنسی"
+
+msgid "Customer chooses"
+msgstr "گاہک منتخب کرے"
+
+msgid "Debug log"
+msgstr "ڈیبگ لاگ"
+
+msgid "Description"
+msgstr "تفصیل"
+
+msgid "Enable"
+msgstr "فعال کریں"
+
+msgid "Enter the API key and the secret key. Until then the payment method is hidden at checkout."
+msgstr "API کلید اور خفیہ کلید درج کریں۔ تب تک یہ ادائیگی کا طریقہ چیک آؤٹ پر چھپا رہے گا۔"
+
+msgid "Every five minutes (Paymenting)"
+msgstr "ہر پانچ منٹ بعد (Paymenting)"
+
+msgid "Expired"
+msgstr "میعاد ختم"
+
+msgid "Failed"
+msgstr "ناکام"
+
+msgid "Gateway URL"
+msgstr "گیٹ وے URL"
+
+msgid "Invoice"
+msgstr "انوائس"
+
+msgid "Last check"
+msgstr "آخری جانچ"
+
+msgid "Late payment — decide in the panel"
+msgstr "تاخیری ادائیگی — پینل میں فیصلہ کریں"
+
+msgid "Leave as is unless Paymenting support tells you otherwise."
+msgstr "جب تک Paymenting سپورٹ کچھ اور نہ کہے، اسے ایسے ہی رہنے دیں۔"
+
+msgid "Leave on \"Customer chooses\" to let the customer pick any currency enabled for your site."
+msgstr "\"گاہک منتخب کرے\" پر رہنے دیں تاکہ گاہک آپ کی سائٹ کے لیے فعال کوئی بھی کرنسی چن سکے۔"
+
+msgid "Logo"
+msgstr "لوگو"
+
+msgid "No invoice has been created for this order yet."
+msgstr "اس آرڈر کے لیے ابھی تک کوئی انوائس نہیں بنی۔"
+
+msgid "Open in panel"
+msgstr "پینل میں کھولیں"
+
+msgid "Open the payment page"
+msgstr "ادائیگی کا صفحہ کھولیں"
+
+#. translators: 1: order number, 2: site name
+msgid "Order %1$s at %2$s"
+msgstr "%2$s پر آرڈر %1$s"
+
+msgid "Order not found."
+msgstr "آرڈر نہیں ملا۔"
+
+msgid "Order status once the payment is confirmed on the blockchain."
+msgstr "بلاک چین پر ادائیگی کی تصدیق ہونے کے بعد آرڈر کا اسٹیٹس۔"
+
+msgid "Paid"
+msgstr "ادا شدہ"
+
+msgid "Partly paid"
+msgstr "جزوی ادائیگی"
+
+msgid "Pay again"
+msgstr "دوبارہ ادائیگی کریں"
+
+msgid "Pay securely with USDT, TRX, BTC and other cryptocurrencies. You will be taken to the Paymenting payment page."
+msgstr "USDT، TRX، BTC اور دیگر کرپٹو کرنسیوں سے محفوظ طریقے سے ادائیگی کریں۔ آپ کو Paymenting کے ادائیگی صفحے پر لے جایا جائے گا۔"
+
+msgid "Pay with crypto"
+msgstr "کرپٹو سے ادائیگی کریں"
+
+msgid "Payment"
+msgstr "ادائیگی"
+
+msgid "Payment page"
+msgstr "ادائیگی کا صفحہ"
+
+msgid "Payment page language"
+msgstr "ادائیگی صفحے کی زبان"
+
+msgid "Payment window (minutes)"
+msgstr "ادائیگی کا وقت (منٹ)"
+
+#. translators: %s: error
+msgid "Paymenting check failed: %s"
+msgstr "Paymenting جانچ ناکام: %s"
+
+msgid "Paymenting needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Paymenting کے لیے WooCommerce ضروری ہے۔ براہِ کرم پہلے WooCommerce انسٹال اور فعال کریں۔"
+
+msgid "Paymenting payment"
+msgstr "Paymenting ادائیگی"
+
+msgid "Paymenting — Crypto"
+msgstr "Paymenting — کرپٹو"
+
+#. translators: Plugin name
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting — WooCommerce کے لیے کرپٹو ادائیگیاں"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: a late payment of %s arrived after the invoice expired. It is not counted yet — accept it at the current rate or refund it in the Paymenting panel."
+msgstr "Paymenting: انوائس کی میعاد ختم ہونے کے بعد %s کی تاخیری ادائیگی موصول ہوئی۔ اسے ابھی شمار نہیں کیا گیا — Paymenting پینل میں اسے موجودہ ریٹ پر قبول کریں یا واپس کریں۔"
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: a new deposit of %1$s reached this order's old payment address (invoice %2$s). It waits to be accepted or refunded in the Paymenting panel; the order status was not changed."
+msgstr "Paymenting: اس آرڈر کے پرانے ادائیگی ایڈریس پر %1$s کا نیا ڈپازٹ آیا ہے (انوائس %2$s)۔ یہ Paymenting پینل میں قبول یا واپس کیے جانے کا منتظر ہے؛ آرڈر کا اسٹیٹس تبدیل نہیں کیا گیا۔"
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: a repeat deposit of %1$s to this order's payment address was confirmed. Transaction: %2$s — the order status was not changed."
+msgstr "Paymenting: اس آرڈر کے ادائیگی ایڈریس پر %1$s کے دہرائے گئے ڈپازٹ کی تصدیق ہو گئی۔ ٹرانزیکشن: %2$s — آرڈر کا اسٹیٹس تبدیل نہیں کیا گیا۔"
+
+#. translators: 1: paid amount and currency, 2: expected amount and currency
+msgid "Paymenting: an invoice was paid, but its amount (%1$s) does not match this order (%2$s). The order was not marked as paid — check it by hand."
+msgstr "Paymenting: ایک انوائس ادا ہوئی، لیکن اس کی رقم (%1$s) اس آرڈر (%2$s) سے مطابقت نہیں رکھتی۔ آرڈر کو ادا شدہ نشان زد نہیں کیا گیا — اسے خود چیک کریں۔"
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: another invoice of this already-paid order was also paid (%1$s, invoice %2$s). The customer may have paid twice — check the Paymenting panel."
+msgstr "Paymenting: اس پہلے سے ادا شدہ آرڈر کی ایک اور انوائس بھی ادا ہو گئی (%1$s، انوائس %2$s)۔ ممکن ہے گاہک نے دو بار ادائیگی کی ہو — Paymenting پینل چیک کریں۔"
+
+#. translators: 1: invoice id, 2: amount and currency
+msgid "Paymenting: invoice %1$s created for %2$s. Waiting for the customer to pay."
+msgstr "Paymenting: %2$s کے لیے انوائس %1$s بنا دی گئی۔ گاہک کی ادائیگی کا انتظار ہے۔"
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: payment confirmed — %1$s. Transaction: %2$s"
+msgstr "Paymenting: ادائیگی کی تصدیق ہو گئی — %1$s۔ ٹرانزیکشن: %2$s"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: payment of %s seen on the blockchain — waiting for network confirmations."
+msgstr "Paymenting: %s کی ادائیگی بلاک چین پر نظر آ گئی — نیٹ ورک تصدیقات کا انتظار ہے۔"
+
+#. translators: 1: status, 2: amount with symbol
+msgid "Paymenting: status \"%1$s\" received for a repeat deposit of %2$s."
+msgstr "Paymenting: %2$s کے دہرائے گئے ڈپازٹ کے لیے اسٹیٹس \"%1$s\" موصول ہوا۔"
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s) and the shortfall was accepted in the Paymenting panel."
+msgstr "Paymenting: گاہک نے انوائس سے کم رقم بھیجی (%2$s میں سے %1$s) اور کمی کو Paymenting پینل میں قبول کر لیا گیا۔"
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s). Waiting for the rest; the shortfall can also be accepted in the Paymenting panel."
+msgstr "Paymenting: گاہک نے انوائس سے کم رقم بھیجی (%2$s میں سے %1$s)۔ باقی رقم کا انتظار ہے؛ کمی کو Paymenting پینل میں قبول بھی کیا جا سکتا ہے۔"
+
+#. translators: %s: error message
+msgid "Paymenting: the invoice could not be created — %s"
+msgstr "Paymenting: انوائس نہیں بن سکی — %s"
+
+#. translators: %s: received amount with symbol
+msgid "Paymenting: the invoice expired after a partial payment of %s. Decide in the Paymenting panel whether to accept it."
+msgstr "Paymenting: %s کی جزوی ادائیگی کے بعد انوائس کی میعاد ختم ہو گئی۔ Paymenting پینل میں فیصلہ کریں کہ اسے قبول کرنا ہے یا نہیں۔"
+
+msgid "Paymenting: the invoice expired without payment."
+msgstr "Paymenting: انوائس کی میعاد ادائیگی کے بغیر ختم ہو گئی۔"
+
+#. translators: 1: amount with symbol, 2: address, 3: refund status
+msgid "Paymenting: the late payment is being refunded to the sender — %1$s to %2$s (status: %3$s)."
+msgstr "Paymenting: تاخیری ادائیگی بھیجنے والے کو واپس کی جا رہی ہے — %1$s، ایڈریس %2$s پر (اسٹیٹس: %3$s)۔"
+
+msgid "Paymenting: the late payment was accepted (its current value was not reported)."
+msgstr "Paymenting: تاخیری ادائیگی قبول کر لی گئی (اس کی موجودہ مالیت نہیں بتائی گئی)۔"
+
+#. translators: 1: fiat value, 2: currency, 3: share of the invoice, 4: rate in USD, 5: who accepted it
+msgid "Paymenting: the late payment was accepted at the current rate — worth %1$s %2$s (%3$s). Rate: %4$s USD%5$s"
+msgstr "Paymenting: تاخیری ادائیگی موجودہ ریٹ پر قبول کر لی گئی — مالیت %1$s %2$s (%3$s)۔ ریٹ: %4$s USD%5$s"
+
+msgid "Paymenting: the order was checked with the gateway."
+msgstr "Paymenting: آرڈر کو گیٹ وے سے جانچ لیا گیا۔"
+
+msgid "Paymenting: the payment failed."
+msgstr "Paymenting: ادائیگی ناکام ہو گئی۔"
+
+msgid "Paymenting: the payment was refunded to the sender."
+msgstr "Paymenting: ادائیگی بھیجنے والے کو واپس کر دی گئی۔"
+
+msgid "Processing"
+msgstr "کارروائی جاری"
+
+msgid "Received"
+msgstr "موصول شدہ"
+
+msgid "Refresh status"
+msgstr "اسٹیٹس ریفریش کریں"
+
+msgid "Refunded"
+msgstr "رقم واپس کر دی گئی"
+
+msgid "Same as the store"
+msgstr "اسٹور والی زبان"
+
+msgid "Secret key"
+msgstr "خفیہ کلید"
+
+msgid "Settings"
+msgstr "ترتیبات"
+
+msgid "Show the Paymenting logo next to the title"
+msgstr "عنوان کے ساتھ Paymenting کا لوگو دکھائیں"
+
+msgid "Shown to the customer at checkout."
+msgstr "چیک آؤٹ پر گاہک کو دکھایا جاتا ہے۔"
+
+msgid "Starts with pk_."
+msgstr "pk_ سے شروع ہوتی ہے۔"
+
+msgid "Starts with sk_. Used to check that notifications really come from the gateway. Never shown to anyone."
+msgstr "sk_ سے شروع ہوتی ہے۔ اس سے جانچا جاتا ہے کہ اطلاعات واقعی گیٹ وے سے آ رہی ہیں۔ یہ کبھی کسی کو نہیں دکھائی جاتی۔"
+
+msgid "Status"
+msgstr "اسٹیٹس"
+
+msgid "Status after payment"
+msgstr "ادائیگی کے بعد اسٹیٹس"
+
+msgid "Take the keys from the Paymenting panel → My websites → your site. The site must be approved first."
+msgstr "کلیدیں Paymenting پینل ← میری ویب سائٹس ← آپ کی سائٹ سے حاصل کریں۔ سائٹ کا پہلے منظور ہونا ضروری ہے۔"
+
+msgid "The API key is not set."
+msgstr "API کلید سیٹ نہیں ہے۔"
+
+msgid "The amount received is less than the invoice. Please send the rest from the payment page."
+msgstr "موصول شدہ رقم انوائس سے کم ہے۔ براہِ کرم باقی رقم ادائیگی کے صفحے سے بھیجیں۔"
+
+msgid "The gateway URL is not set."
+msgstr "گیٹ وے URL سیٹ نہیں ہے۔"
+
+msgid "The gateway is in maintenance:"
+msgstr "گیٹ وے مینٹیننس میں ہے:"
+
+msgid "The gateway response could not be read (HTTP %d)."
+msgstr "گیٹ وے کا جواب پڑھا نہیں جا سکا (HTTP %d)۔"
+
+msgid "The gateway response was incomplete. Please contact the store."
+msgstr "گیٹ وے کا جواب نامکمل تھا۔ براہِ کرم اسٹور سے رابطہ کریں۔"
+
+msgid "The invoice expires after this time and the order is cancelled. Money that arrives later waits in the panel to be accepted or refunded."
+msgstr "اس وقت کے بعد انوائس کی میعاد ختم ہو جاتی ہے اور آرڈر منسوخ ہو جاتا ہے۔ بعد میں آنے والی رقم پینل میں قبول یا واپس کیے جانے کا انتظار کرتی ہے۔"
+
+msgid "The order amount is above the maximum for crypto payment. Please choose another payment method."
+msgstr "آرڈر کی رقم کرپٹو ادائیگی کی زیادہ سے زیادہ حد سے زیادہ ہے۔ براہِ کرم ادائیگی کا کوئی اور طریقہ منتخب کریں۔"
+
+msgid "The order amount is below the minimum for crypto payment. Please choose another payment method."
+msgstr "آرڈر کی رقم کرپٹو ادائیگی کی کم از کم حد سے کم ہے۔ براہِ کرم ادائیگی کا کوئی اور طریقہ منتخب کریں۔"
+
+msgid "The payment gateway is busy right now. Please try again in a minute."
+msgstr "ادائیگی گیٹ وے اس وقت مصروف ہے۔ براہِ کرم ایک منٹ بعد دوبارہ کوشش کریں۔"
+
+msgid "The payment gateway is temporarily unavailable."
+msgstr "ادائیگی گیٹ وے عارضی طور پر دستیاب نہیں ہے۔"
+
+msgid "This order has no Paymenting invoice."
+msgstr "اس آرڈر کی کوئی Paymenting انوائس نہیں ہے۔"
+
+msgid "This payment has expired. If you still want the order, you can pay it again."
+msgstr "اس ادائیگی کی میعاد ختم ہو گئی ہے۔ اگر آپ اب بھی یہ آرڈر چاہتے ہیں تو دوبارہ ادائیگی کر سکتے ہیں۔"
+
+msgid "This store currency cannot be paid with crypto."
+msgstr "اس اسٹور کرنسی میں کرپٹو سے ادائیگی نہیں ہو سکتی۔"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "Transaction"
+msgstr "ٹرانزیکشن"
+
+msgid "Transaction:"
+msgstr "ٹرانزیکشن:"
+
+msgid "Turn on only while troubleshooting. See WooCommerce → Status → Logs (source \"cryptogate\")."
+msgstr "صرف مسئلہ حل کرتے وقت آن کریں۔ WooCommerce ← اسٹیٹس ← لاگز دیکھیں (سورس \"cryptogate\")۔"
+
+msgid "Unknown error from the gateway."
+msgstr "گیٹ وے کی طرف سے نامعلوم خرابی۔"
+
+msgid "Waiting for currency choice"
+msgstr "کرنسی کے انتخاب کا انتظار"
+
+msgid "Waiting for payment"
+msgstr "ادائیگی کا انتظار"
+
+msgid "We have received your crypto payment and are waiting for network confirmations. You will get another email once it is confirmed."
+msgstr "ہمیں آپ کی کرپٹو ادائیگی موصول ہو گئی ہے اور ہم نیٹ ورک تصدیقات کا انتظار کر رہے ہیں۔ تصدیق ہوتے ہی آپ کو ایک اور ای میل موصول ہوگی۔"
+
+msgid "We have seen your payment. It is waiting for network confirmations — this page updates when it is confirmed, and you will also get an email."
+msgstr "ہمیں آپ کی ادائیگی نظر آ گئی ہے۔ یہ نیٹ ورک تصدیقات کی منتظر ہے — تصدیق ہونے پر یہ صفحہ اپ ڈیٹ ہو جائے گا، اور آپ کو ای میل بھی موصول ہوگی۔"
+
+#. translators: %s: webhook URL
+msgid "Webhook URL of this store: %s — you do not need to enter it anywhere, the plugin sends it with every payment."
+msgstr "اس اسٹور کا ویب ہک URL: %s — اسے کہیں درج کرنے کی ضرورت نہیں، پلگ اِن اسے ہر ادائیگی کے ساتھ خود بھیجتا ہے۔"
+
+msgid "WooCommerce default (Processing, or Completed for virtual downloads)"
+msgstr "WooCommerce کا ڈیفالٹ (کارروائی جاری، یا ورچوئل ڈاؤن لوڈز کے لیے مکمل)"
+
+msgid "Write details to the WooCommerce log"
+msgstr "تفصیلات WooCommerce لاگ میں لکھیں"
+
+msgid "You are not allowed to do this."
+msgstr "آپ کو یہ کرنے کی اجازت نہیں ہے۔"
+
+msgid "Your crypto payment is confirmed. Thank you!"
+msgstr "آپ کی کرپٹو ادائیگی کی تصدیق ہو گئی ہے۔ شکریہ!"
+
+msgid "Your order will be processed once your crypto payment is confirmed."
+msgstr "آپ کی کرپٹو ادائیگی کی تصدیق ہوتے ہی آپ کے آرڈر پر کارروائی کی جائے گی۔"
+
+msgid "Your payment has not been confirmed yet. If you have already sent it, confirmation can take a few minutes."
+msgstr "آپ کی ادائیگی کی ابھی تصدیق نہیں ہوئی۔ اگر آپ ادائیگی بھیج چکے ہیں تو تصدیق میں چند منٹ لگ سکتے ہیں۔"
+
+#. translators: 1: store currency, 2: supported currencies
+msgid "Your store currency (%1$s) is not supported, so this payment method is hidden at checkout. Supported: %2$s."
+msgstr "آپ کے اسٹور کی کرنسی (%1$s) سپورٹ نہیں ہوتی، اس لیے یہ ادائیگی کا طریقہ چیک آؤٹ پر چھپا ہوا ہے۔ سپورٹ شدہ: %2$s۔"
+
+msgid "Your store does not use HTTPS. The gateway may refuse its webhook URL; payments are still picked up by the background check every few minutes."
+msgstr "آپ کا اسٹور HTTPS استعمال نہیں کرتا۔ ممکن ہے گیٹ وے اس کا ویب ہک URL قبول نہ کرے؛ پھر بھی ہر چند منٹ بعد پس منظر کی جانچ سے ادائیگیاں پکڑی جاتی رہیں گی۔"
+
+msgid "share of the invoice unknown"
+msgstr "انوائس میں حصہ نامعلوم"
+
+
+msgid "Another copy of the Paymenting plugin (an older version in a different folder) is still active. Deactivate and delete it; this version keeps your settings."
+msgstr "Paymenting پلگ اِن کی ایک اور کاپی (کسی دوسرے فولڈر میں پرانا ورژن) ابھی بھی فعال ہے۔ اسے غیر فعال کر کے حذف کریں؛ یہ ورژن آپ کی ترتیبات برقرار رکھتا ہے۔"
+
+msgid "Documentation"
+msgstr "دستاویزات"
+
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting – کرپٹو ادائیگیاں"
+
+msgid "Support"
+msgstr "معاونت"
+
+msgid "When a customer pays with cryptocurrency, the order number, order amount and currency, and the customer's name and email address are sent to Paymenting (paymenting.io) to create the payment. The customer then pays on the Paymenting payment page. Paymenting's privacy policy: https://paymenting.io/privacy"
+msgstr "جب کوئی گاہک کرپٹو کرنسی سے ادائیگی کرتا ہے تو ادائیگی بنانے کے لیے آرڈر نمبر، آرڈر کی رقم اور کرنسی، اور گاہک کا نام اور ای میل پتہ Paymenting (paymenting.io) کو بھیجا جاتا ہے۔ پھر گاہک Paymenting کے ادائیگی صفحے پر ادائیگی کرتا ہے۔ Paymenting کی رازداری کی پالیسی: https://paymenting.io/privacy"

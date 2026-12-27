@@ -1,0 +1,416 @@
+# Chinese (Simplified) translation of Paymenting Crypto Payments
+msgid ""
+msgstr ""
+"Project-Id-Version: Paymenting Crypto Payments 2.3.0\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: paymenting-crypto-payments\n"
+
+#. translators: %s: time difference
+msgid "%s ago"
+msgstr "%s前"
+
+#. translators: %s: percentage
+msgid "%s%% of the invoice"
+msgstr "账单金额的 %s%%"
+
+#. translators: %s: estimated return time
+msgid "(expected back: %s)"
+msgstr "（预计恢复时间：%s）"
+
+msgid ", by %s"
+msgstr "，操作人：%s"
+
+msgid "API key"
+msgstr "API 密钥"
+
+#. translators: Plugin description
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies in WooCommerce through the Paymenting gateway. Works with both the classic and the block checkout."
+msgstr "通过 Paymenting 网关在 WooCommerce 中接受 USDT、TRX、BTC 及其他加密货币付款。同时支持经典结账和区块结账。"
+
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies through the Paymenting gateway. The customer pays on a secure Paymenting page and the order is updated automatically."
+msgstr "通过 Paymenting 网关接受 USDT、TRX、BTC 及其他加密货币付款。客户在安全的 Paymenting 页面上付款，订单会自动更新。"
+
+msgid "Accept crypto payments"
+msgstr "接受加密货币付款"
+
+msgid "Advanced"
+msgstr "高级"
+
+msgid "Amount"
+msgstr "金额"
+
+msgid "Back to the payment page"
+msgstr "返回付款页面"
+
+msgid "Check now"
+msgstr "立即检查"
+
+msgid "Completed"
+msgstr "已完成"
+
+msgid "Confirming on the blockchain"
+msgstr "区块链确认中"
+
+msgid "Connected to the gateway (site: %s)."
+msgstr "已连接到网关（网站：%s）。"
+
+msgid "Connected to the gateway."
+msgstr "已连接到网关。"
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "Could not connect to the gateway:"
+msgstr "无法连接到网关："
+
+msgid "Could not reach the payment gateway. Please try again in a moment."
+msgstr "无法连接到支付网关。请稍后重试。"
+
+msgid "Cryptocurrency"
+msgstr "加密货币"
+
+msgid "Customer chooses"
+msgstr "由客户选择"
+
+msgid "Debug log"
+msgstr "调试日志"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Enter the API key and the secret key. Until then the payment method is hidden at checkout."
+msgstr "请输入 API 密钥和私钥。在此之前，结账时将隐藏此付款方式。"
+
+msgid "Every five minutes (Paymenting)"
+msgstr "每五分钟（Paymenting）"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Failed"
+msgstr "失败"
+
+msgid "Gateway URL"
+msgstr "网关 URL"
+
+msgid "Invoice"
+msgstr "账单"
+
+msgid "Last check"
+msgstr "上次检查"
+
+msgid "Late payment — decide in the panel"
+msgstr "逾期付款 — 请在后台处理"
+
+msgid "Leave as is unless Paymenting support tells you otherwise."
+msgstr "除非 Paymenting 支持团队另有说明，否则请保持不变。"
+
+msgid "Leave on \"Customer chooses\" to let the customer pick any currency enabled for your site."
+msgstr "保持为“由客户选择”，客户即可从您网站已启用的任意币种中选择。"
+
+msgid "Logo"
+msgstr "徽标"
+
+msgid "No invoice has been created for this order yet."
+msgstr "尚未为此订单创建账单。"
+
+msgid "Open in panel"
+msgstr "在后台中打开"
+
+msgid "Open the payment page"
+msgstr "打开付款页面"
+
+#. translators: 1: order number, 2: site name
+msgid "Order %1$s at %2$s"
+msgstr "%2$s 的订单 %1$s"
+
+msgid "Order not found."
+msgstr "未找到订单。"
+
+msgid "Order status once the payment is confirmed on the blockchain."
+msgstr "付款在区块链上确认后的订单状态。"
+
+msgid "Paid"
+msgstr "已付款"
+
+msgid "Partly paid"
+msgstr "部分付款"
+
+msgid "Pay again"
+msgstr "重新付款"
+
+msgid "Pay securely with USDT, TRX, BTC and other cryptocurrencies. You will be taken to the Paymenting payment page."
+msgstr "使用 USDT、TRX、BTC 及其他加密货币安全付款。您将被转到 Paymenting 付款页面。"
+
+msgid "Pay with crypto"
+msgstr "使用加密货币付款"
+
+msgid "Payment"
+msgstr "付款"
+
+msgid "Payment page"
+msgstr "付款页面"
+
+msgid "Payment page language"
+msgstr "付款页面语言"
+
+msgid "Payment window (minutes)"
+msgstr "付款时限（分钟）"
+
+#. translators: %s: error
+msgid "Paymenting check failed: %s"
+msgstr "Paymenting 检查失败：%s"
+
+msgid "Paymenting needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Paymenting 需要 WooCommerce。请先安装并启用 WooCommerce。"
+
+msgid "Paymenting payment"
+msgstr "Paymenting 付款"
+
+msgid "Paymenting — Crypto"
+msgstr "Paymenting — 加密货币"
+
+#. translators: Plugin name
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting — WooCommerce 加密货币支付"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: a late payment of %s arrived after the invoice expired. It is not counted yet — accept it at the current rate or refund it in the Paymenting panel."
+msgstr "Paymenting: 账单过期后收到一笔 %s 的逾期付款。该款项尚未计入 — 请在 Paymenting 后台按当前汇率接受或退款。"
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: a new deposit of %1$s reached this order's old payment address (invoice %2$s). It waits to be accepted or refunded in the Paymenting panel; the order status was not changed."
+msgstr "Paymenting: 此订单的旧付款地址收到一笔新的 %1$s 入账（账单 %2$s）。该款项等待在 Paymenting 后台接受或退款；订单状态未更改。"
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: a repeat deposit of %1$s to this order's payment address was confirmed. Transaction: %2$s — the order status was not changed."
+msgstr "Paymenting: 转入此订单付款地址的一笔 %1$s 重复入账已确认。交易：%2$s — 订单状态未更改。"
+
+#. translators: 1: paid amount and currency, 2: expected amount and currency
+msgid "Paymenting: an invoice was paid, but its amount (%1$s) does not match this order (%2$s). The order was not marked as paid — check it by hand."
+msgstr "Paymenting: 有一张账单已支付，但其金额（%1$s）与此订单（%2$s）不符。订单未被标记为已付款 — 请手动核查。"
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: another invoice of this already-paid order was also paid (%1$s, invoice %2$s). The customer may have paid twice — check the Paymenting panel."
+msgstr "Paymenting: 此订单已付款，但其另一张账单也被支付了（%1$s，账单 %2$s）。客户可能重复付款 — 请在 Paymenting 后台核查。"
+
+#. translators: 1: invoice id, 2: amount and currency
+msgid "Paymenting: invoice %1$s created for %2$s. Waiting for the customer to pay."
+msgstr "Paymenting: 已创建账单 %1$s，金额 %2$s。等待客户付款。"
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: payment confirmed — %1$s. Transaction: %2$s"
+msgstr "Paymenting: 付款已确认 — %1$s。交易：%2$s"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: payment of %s seen on the blockchain — waiting for network confirmations."
+msgstr "Paymenting: 已在区块链上检测到 %s 的付款 — 正在等待网络确认。"
+
+#. translators: 1: status, 2: amount with symbol
+msgid "Paymenting: status \"%1$s\" received for a repeat deposit of %2$s."
+msgstr "Paymenting: 一笔 %2$s 的重复入账收到状态“%1$s”。"
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s) and the shortfall was accepted in the Paymenting panel."
+msgstr "Paymenting: 客户支付的金额少于账单金额（已收 %1$s，应付 %2$s），差额已在 Paymenting 后台被接受。"
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s). Waiting for the rest; the shortfall can also be accepted in the Paymenting panel."
+msgstr "Paymenting: 客户支付的金额少于账单金额（已收 %1$s，应付 %2$s）。正在等待余款；也可以在 Paymenting 后台接受差额。"
+
+#. translators: %s: error message
+msgid "Paymenting: the invoice could not be created — %s"
+msgstr "Paymenting: 无法创建账单 — %s"
+
+#. translators: %s: received amount with symbol
+msgid "Paymenting: the invoice expired after a partial payment of %s. Decide in the Paymenting panel whether to accept it."
+msgstr "Paymenting: 账单在部分付款 %s 后已过期。请在 Paymenting 后台决定是否接受。"
+
+msgid "Paymenting: the invoice expired without payment."
+msgstr "Paymenting: 账单已过期，未收到付款。"
+
+#. translators: 1: amount with symbol, 2: address, 3: refund status
+msgid "Paymenting: the late payment is being refunded to the sender — %1$s to %2$s (status: %3$s)."
+msgstr "Paymenting: 逾期付款正在退还给付款方 — %1$s 退至 %2$s（状态：%3$s）。"
+
+msgid "Paymenting: the late payment was accepted (its current value was not reported)."
+msgstr "Paymenting: 逾期付款已被接受（未报告其当前价值）。"
+
+#. translators: 1: fiat value, 2: currency, 3: share of the invoice, 4: rate in USD, 5: who accepted it
+msgid "Paymenting: the late payment was accepted at the current rate — worth %1$s %2$s (%3$s). Rate: %4$s USD%5$s"
+msgstr "Paymenting: 逾期付款已按当前汇率接受 — 价值 %1$s %2$s（%3$s）。汇率：%4$s USD%5$s"
+
+msgid "Paymenting: the order was checked with the gateway."
+msgstr "Paymenting: 已通过网关核查此订单。"
+
+msgid "Paymenting: the payment failed."
+msgstr "Paymenting: 付款失败。"
+
+msgid "Paymenting: the payment was refunded to the sender."
+msgstr "Paymenting: 款项已退还给付款方。"
+
+msgid "Processing"
+msgstr "处理中"
+
+msgid "Received"
+msgstr "已收到"
+
+msgid "Refresh status"
+msgstr "刷新状态"
+
+msgid "Refunded"
+msgstr "已退款"
+
+msgid "Same as the store"
+msgstr "与商店相同"
+
+msgid "Secret key"
+msgstr "私钥"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Show the Paymenting logo next to the title"
+msgstr "在标题旁显示 Paymenting 徽标"
+
+msgid "Shown to the customer at checkout."
+msgstr "结账时向客户显示。"
+
+msgid "Starts with pk_."
+msgstr "以 pk_ 开头。"
+
+msgid "Starts with sk_. Used to check that notifications really come from the gateway. Never shown to anyone."
+msgstr "以 sk_ 开头。用于验证通知确实来自网关。不会向任何人显示。"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Status after payment"
+msgstr "付款后的状态"
+
+msgid "Take the keys from the Paymenting panel → My websites → your site. The site must be approved first."
+msgstr "请在 Paymenting 后台 → 我的网站 → 您的网站 中获取密钥。网站须先通过审核。"
+
+msgid "The API key is not set."
+msgstr "未设置 API 密钥。"
+
+msgid "The amount received is less than the invoice. Please send the rest from the payment page."
+msgstr "已收到的金额少于账单金额。请在付款页面支付余款。"
+
+msgid "The gateway URL is not set."
+msgstr "未设置网关 URL。"
+
+msgid "The gateway is in maintenance:"
+msgstr "网关正在维护："
+
+msgid "The gateway response could not be read (HTTP %d)."
+msgstr "无法读取网关响应（HTTP %d）。"
+
+msgid "The gateway response was incomplete. Please contact the store."
+msgstr "网关响应不完整。请联系商家。"
+
+msgid "The invoice expires after this time and the order is cancelled. Money that arrives later waits in the panel to be accepted or refunded."
+msgstr "超过此时间后账单将过期，订单将被取消。之后到账的款项会在后台等待接受或退款。"
+
+msgid "The order amount is above the maximum for crypto payment. Please choose another payment method."
+msgstr "订单金额超过加密货币付款的最高限额。请选择其他付款方式。"
+
+msgid "The order amount is below the minimum for crypto payment. Please choose another payment method."
+msgstr "订单金额低于加密货币付款的最低限额。请选择其他付款方式。"
+
+msgid "The payment gateway is busy right now. Please try again in a minute."
+msgstr "支付网关当前繁忙。请一分钟后重试。"
+
+msgid "The payment gateway is temporarily unavailable."
+msgstr "支付网关暂时不可用。"
+
+msgid "This order has no Paymenting invoice."
+msgstr "此订单没有 Paymenting 账单。"
+
+msgid "This payment has expired. If you still want the order, you can pay it again."
+msgstr "此付款已过期。如果您仍需要此订单，可以重新付款。"
+
+msgid "This store currency cannot be paid with crypto."
+msgstr "此商店货币无法使用加密货币支付。"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "Transaction"
+msgstr "交易"
+
+msgid "Transaction:"
+msgstr "交易："
+
+msgid "Turn on only while troubleshooting. See WooCommerce → Status → Logs (source \"cryptogate\")."
+msgstr "仅在排查问题时开启。请查看 WooCommerce → 状态 → 日志（来源“cryptogate”）。"
+
+msgid "Unknown error from the gateway."
+msgstr "网关返回未知错误。"
+
+msgid "Waiting for currency choice"
+msgstr "等待选择币种"
+
+msgid "Waiting for payment"
+msgstr "等待付款"
+
+msgid "We have received your crypto payment and are waiting for network confirmations. You will get another email once it is confirmed."
+msgstr "我们已收到您的加密货币付款，正在等待网络确认。确认后您将再收到一封电子邮件。"
+
+msgid "We have seen your payment. It is waiting for network confirmations — this page updates when it is confirmed, and you will also get an email."
+msgstr "我们已检测到您的付款，正在等待网络确认 — 确认后此页面会自动更新，您也会收到一封电子邮件。"
+
+#. translators: %s: webhook URL
+msgid "Webhook URL of this store: %s — you do not need to enter it anywhere, the plugin sends it with every payment."
+msgstr "本商店的 Webhook URL：%s — 您无需在任何地方填写，插件会随每笔付款自动发送。"
+
+msgid "WooCommerce default (Processing, or Completed for virtual downloads)"
+msgstr "WooCommerce 默认（处理中；虚拟可下载商品为已完成）"
+
+msgid "Write details to the WooCommerce log"
+msgstr "将详细信息写入 WooCommerce 日志"
+
+msgid "You are not allowed to do this."
+msgstr "您无权执行此操作。"
+
+msgid "Your crypto payment is confirmed. Thank you!"
+msgstr "您的加密货币付款已确认。谢谢！"
+
+msgid "Your order will be processed once your crypto payment is confirmed."
+msgstr "您的加密货币付款确认后，我们将处理您的订单。"
+
+msgid "Your payment has not been confirmed yet. If you have already sent it, confirmation can take a few minutes."
+msgstr "您的付款尚未确认。如果您已付款，确认可能需要几分钟。"
+
+#. translators: 1: store currency, 2: supported currencies
+msgid "Your store currency (%1$s) is not supported, so this payment method is hidden at checkout. Supported: %2$s."
+msgstr "不支持您的商店货币（%1$s），因此结账时将隐藏此付款方式。支持的货币：%2$s。"
+
+msgid "Your store does not use HTTPS. The gateway may refuse its webhook URL; payments are still picked up by the background check every few minutes."
+msgstr "您的商店未使用 HTTPS。网关可能会拒绝其 Webhook URL；不过后台检查每隔几分钟仍会获取付款。"
+
+msgid "share of the invoice unknown"
+msgstr "占账单比例未知"
+
+
+msgid "Another copy of the Paymenting plugin (an older version in a different folder) is still active. Deactivate and delete it; this version keeps your settings."
+msgstr "另一份 Paymenting 插件（位于其他文件夹的旧版本）仍处于启用状态。请将其停用并删除；此版本会保留您的设置。"
+
+msgid "Documentation"
+msgstr "文档"
+
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting 加密货币支付"
+
+msgid "Support"
+msgstr "支持"
+
+msgid "When a customer pays with cryptocurrency, the order number, order amount and currency, and the customer's name and email address are sent to Paymenting (paymenting.io) to create the payment. The customer then pays on the Paymenting payment page. Paymenting's privacy policy: https://paymenting.io/privacy"
+msgstr "当客户使用加密货币付款时，订单号、订单金额和货币以及客户的姓名和电子邮件地址会发送到 Paymenting（paymenting.io）以创建付款。然后客户在 Paymenting 付款页面上完成付款。Paymenting 隐私政策：https://paymenting.io/privacy"

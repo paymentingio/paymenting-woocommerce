@@ -1,0 +1,416 @@
+# Central Kurdish (Sorani) translation of Paymenting Crypto Payments
+msgid ""
+msgstr ""
+"Project-Id-Version: Paymenting Crypto Payments 2.3.0\n"
+"Language: ckb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: paymenting-crypto-payments\n"
+
+#. translators: %s: time difference
+msgid "%s ago"
+msgstr "%s لەمەوبەر"
+
+#. translators: %s: percentage
+msgid "%s%% of the invoice"
+msgstr "%s%%ی پسوولەکە"
+
+#. translators: %s: estimated return time
+msgid "(expected back: %s)"
+msgstr "(کاتی گەڕانەوەی چاوەڕوانکراو: %s)"
+
+msgid ", by %s"
+msgstr "، لەلایەن %s"
+
+msgid "API key"
+msgstr "کلیلی API"
+
+#. translators: Plugin description
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies in WooCommerce through the Paymenting gateway. Works with both the classic and the block checkout."
+msgstr "USDT، TRX، BTC و دراوە دیجیتاڵییەکانی تر لە WooCommerce لە ڕێگەی دەروازەی Paymenting وەربگرە. لەگەڵ هەردوو پەڕەی تەواوکردنی کڕینی کلاسیک و بلۆکی کار دەکات."
+
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies through the Paymenting gateway. The customer pays on a secure Paymenting page and the order is updated automatically."
+msgstr "USDT، TRX، BTC و دراوە دیجیتاڵییەکانی تر لە ڕێگەی دەروازەی Paymenting وەربگرە. کڕیار لە پەڕەیەکی پارێزراوی Paymenting پارە دەدات و داواکارییەکە بە شێوەی خۆکار نوێ دەکرێتەوە."
+
+msgid "Accept crypto payments"
+msgstr "وەرگرتنی پارەدانی کریپتۆ"
+
+msgid "Advanced"
+msgstr "پێشکەوتوو"
+
+msgid "Amount"
+msgstr "بڕ"
+
+msgid "Back to the payment page"
+msgstr "گەڕانەوە بۆ پەڕەی پارەدان"
+
+msgid "Check now"
+msgstr "ئێستا بپشکنە"
+
+msgid "Completed"
+msgstr "تەواوبوو"
+
+msgid "Confirming on the blockchain"
+msgstr "پشتڕاستکردنەوە لەسەر بلۆکچەین"
+
+msgid "Connected to the gateway (site: %s)."
+msgstr "بە دەروازەکەوە پەیوەست بوو (ماڵپەڕ: %s)."
+
+msgid "Connected to the gateway."
+msgstr "بە دەروازەکەوە پەیوەست بوو."
+
+msgid "Connection"
+msgstr "پەیوەندی"
+
+msgid "Could not connect to the gateway:"
+msgstr "نەتوانرا پەیوەندی بە دەروازەکەوە بکرێت:"
+
+msgid "Could not reach the payment gateway. Please try again in a moment."
+msgstr "نەتوانرا بگەینە دەروازەی پارەدان. تکایە دوای کەمێک دووبارە هەوڵ بدەرەوە."
+
+msgid "Cryptocurrency"
+msgstr "دراوی کریپتۆ"
+
+msgid "Customer chooses"
+msgstr "کڕیار هەڵدەبژێرێت"
+
+msgid "Debug log"
+msgstr "تۆماری هەڵەدۆزینەوە"
+
+msgid "Description"
+msgstr "وەسف"
+
+msgid "Enable"
+msgstr "چالاککردن"
+
+msgid "Enter the API key and the secret key. Until then the payment method is hidden at checkout."
+msgstr "کلیلی API و کلیلی نهێنی بنووسە. تا ئەو کاتە ڕێگەی پارەدانەکە لە کاتی تەواوکردنی کڕیندا شاردراوەیە."
+
+msgid "Every five minutes (Paymenting)"
+msgstr "هەر پێنج خولەک جارێک (Paymenting)"
+
+msgid "Expired"
+msgstr "بەسەرچووە"
+
+msgid "Failed"
+msgstr "سەرکەوتوو نەبوو"
+
+msgid "Gateway URL"
+msgstr "URLی دەروازە"
+
+msgid "Invoice"
+msgstr "پسوولە"
+
+msgid "Last check"
+msgstr "دوایین پشکنین"
+
+msgid "Late payment — decide in the panel"
+msgstr "پارەدانی دواکەوتوو — لە پانێڵدا بڕیار بدە"
+
+msgid "Leave as is unless Paymenting support tells you otherwise."
+msgstr "وەک خۆی جێی بهێڵە، مەگەر پشتیوانیی Paymenting شتێکی ترت پێ بڵێت."
+
+msgid "Leave on \"Customer chooses\" to let the customer pick any currency enabled for your site."
+msgstr "لەسەر «کڕیار هەڵدەبژێرێت» جێی بهێڵە تا کڕیار بتوانێت هەر دراوێک کە بۆ ماڵپەڕەکەت چالاک کراوە هەڵبژێرێت."
+
+msgid "Logo"
+msgstr "لۆگۆ"
+
+msgid "No invoice has been created for this order yet."
+msgstr "هێشتا هیچ پسوولەیەک بۆ ئەم داواکارییە دروست نەکراوە."
+
+msgid "Open in panel"
+msgstr "لە پانێڵدا بیکەرەوە"
+
+msgid "Open the payment page"
+msgstr "کردنەوەی پەڕەی پارەدان"
+
+#. translators: 1: order number, 2: site name
+msgid "Order %1$s at %2$s"
+msgstr "داواکاریی %1$s لە %2$s"
+
+msgid "Order not found."
+msgstr "داواکارییەکە نەدۆزرایەوە."
+
+msgid "Order status once the payment is confirmed on the blockchain."
+msgstr "دۆخی داواکاری کاتێک پارەدانەکە لەسەر بلۆکچەین پشتڕاست دەکرێتەوە."
+
+msgid "Paid"
+msgstr "دراوە"
+
+msgid "Partly paid"
+msgstr "بەشێکی دراوە"
+
+msgid "Pay again"
+msgstr "دووبارە پارە بدە"
+
+msgid "Pay securely with USDT, TRX, BTC and other cryptocurrencies. You will be taken to the Paymenting payment page."
+msgstr "بە USDT، TRX، BTC و دراوە دیجیتاڵییەکانی تر بە شێوەیەکی پارێزراو پارە بدە. دەگوازرێیتەوە بۆ پەڕەی پارەدانی Paymenting."
+
+msgid "Pay with crypto"
+msgstr "پارەدان بە کریپتۆ"
+
+msgid "Payment"
+msgstr "پارەدان"
+
+msgid "Payment page"
+msgstr "پەڕەی پارەدان"
+
+msgid "Payment page language"
+msgstr "زمانی پەڕەی پارەدان"
+
+msgid "Payment window (minutes)"
+msgstr "ماوەی پارەدان (خولەک)"
+
+#. translators: %s: error
+msgid "Paymenting check failed: %s"
+msgstr "پشکنینی Paymenting سەرکەوتوو نەبوو: %s"
+
+msgid "Paymenting needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Paymenting پێویستی بە WooCommerce هەیە. تکایە سەرەتا WooCommerce دابمەزرێنە و چالاکی بکە."
+
+msgid "Paymenting payment"
+msgstr "پارەدانی Paymenting"
+
+msgid "Paymenting — Crypto"
+msgstr "Paymenting — کریپتۆ"
+
+#. translators: Plugin name
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting — پارەدانی کریپتۆ بۆ WooCommerce"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: a late payment of %s arrived after the invoice expired. It is not counted yet — accept it at the current rate or refund it in the Paymenting panel."
+msgstr "Paymenting: پارەدانێکی دواکەوتووی %s دوای بەسەرچوونی پسوولەکە گەیشت. هێشتا هەژمار نەکراوە — لە پانێڵی Paymenting بە نرخی ئێستا پەسەندی بکە یان بیگەڕێنەرەوە."
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: a new deposit of %1$s reached this order's old payment address (invoice %2$s). It waits to be accepted or refunded in the Paymenting panel; the order status was not changed."
+msgstr "Paymenting: پارەیەکی نوێی %1$s گەیشتە ناونیشانی پارەدانی کۆنی ئەم داواکارییە (پسوولەی %2$s). لە پانێڵی Paymenting چاوەڕێی پەسەندکردن یان گەڕاندنەوەیە؛ دۆخی داواکارییەکە نەگۆڕدرا."
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: a repeat deposit of %1$s to this order's payment address was confirmed. Transaction: %2$s — the order status was not changed."
+msgstr "Paymenting: پارەدانێکی دووبارەی %1$s بۆ ناونیشانی پارەدانی ئەم داواکارییە پشتڕاست کرایەوە. مامەڵە: %2$s — دۆخی داواکارییەکە نەگۆڕدرا."
+
+#. translators: 1: paid amount and currency, 2: expected amount and currency
+msgid "Paymenting: an invoice was paid, but its amount (%1$s) does not match this order (%2$s). The order was not marked as paid — check it by hand."
+msgstr "Paymenting: پسوولەیەک پارەی درا، بەڵام بڕەکەی (%1$s) لەگەڵ ئەم داواکارییە (%2$s) ناگونجێت. داواکارییەکە وەک دراو نیشان نەکرا — بە دەست بیپشکنە."
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: another invoice of this already-paid order was also paid (%1$s, invoice %2$s). The customer may have paid twice — check the Paymenting panel."
+msgstr "Paymenting: پسوولەیەکی تری ئەم داواکارییەی کە پێشتر پارەکەی دراوە، ئەویش پارەی درا (%1$s، پسوولەی %2$s). لەوانەیە کڕیار دوو جار پارەی دابێت — پانێڵی Paymenting بپشکنە."
+
+#. translators: 1: invoice id, 2: amount and currency
+msgid "Paymenting: invoice %1$s created for %2$s. Waiting for the customer to pay."
+msgstr "Paymenting: پسوولەی %1$s بۆ %2$s دروست کرا. چاوەڕێی پارەدانی کڕیارین."
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: payment confirmed — %1$s. Transaction: %2$s"
+msgstr "Paymenting: پارەدان پشتڕاست کرایەوە — %1$s. مامەڵە: %2$s"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: payment of %s seen on the blockchain — waiting for network confirmations."
+msgstr "Paymenting: پارەدانی %s لەسەر بلۆکچەین بینرا — چاوەڕێی پشتڕاستکردنەوەکانی تۆڕ."
+
+#. translators: 1: status, 2: amount with symbol
+msgid "Paymenting: status \"%1$s\" received for a repeat deposit of %2$s."
+msgstr "Paymenting: دۆخی «%1$s» بۆ پارەدانێکی دووبارەی %2$s وەرگیرا."
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s) and the shortfall was accepted in the Paymenting panel."
+msgstr "Paymenting: کڕیار کەمتر لە بڕی پسوولەکەی نارد (%1$s لە %2$s) و کەمییەکە لە پانێڵی Paymenting پەسەند کرا."
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s). Waiting for the rest; the shortfall can also be accepted in the Paymenting panel."
+msgstr "Paymenting: کڕیار کەمتر لە بڕی پسوولەکەی نارد (%1$s لە %2$s). چاوەڕێی ماوەکەین؛ دەشتوانرێت کەمییەکە لە پانێڵی Paymenting پەسەند بکرێت."
+
+#. translators: %s: error message
+msgid "Paymenting: the invoice could not be created — %s"
+msgstr "Paymenting: پسوولەکە دروست نەکرا — %s"
+
+#. translators: %s: received amount with symbol
+msgid "Paymenting: the invoice expired after a partial payment of %s. Decide in the Paymenting panel whether to accept it."
+msgstr "Paymenting: پسوولەکە دوای پارەدانی بەشەکیی %s بەسەرچوو. لە پانێڵی Paymenting بڕیار بدە کە پەسەندی دەکەیت یان نا."
+
+msgid "Paymenting: the invoice expired without payment."
+msgstr "Paymenting: پسوولەکە بێ پارەدان بەسەرچوو."
+
+#. translators: 1: amount with symbol, 2: address, 3: refund status
+msgid "Paymenting: the late payment is being refunded to the sender — %1$s to %2$s (status: %3$s)."
+msgstr "Paymenting: پارەدانە دواکەوتووەکە بۆ نێرەر دەگەڕێندرێتەوە — %1$s بۆ %2$s (دۆخ: %3$s)."
+
+msgid "Paymenting: the late payment was accepted (its current value was not reported)."
+msgstr "Paymenting: پارەدانە دواکەوتووەکە پەسەند کرا (بەهای ئێستای ڕاپۆرت نەکرا)."
+
+#. translators: 1: fiat value, 2: currency, 3: share of the invoice, 4: rate in USD, 5: who accepted it
+msgid "Paymenting: the late payment was accepted at the current rate — worth %1$s %2$s (%3$s). Rate: %4$s USD%5$s"
+msgstr "Paymenting: پارەدانە دواکەوتووەکە بە نرخی ئێستا پەسەند کرا — بە بەهای %1$s %2$s (%3$s). نرخ: %4$s USD%5$s"
+
+msgid "Paymenting: the order was checked with the gateway."
+msgstr "Paymenting: داواکارییەکە لەگەڵ دەروازەکەدا پشکنرا."
+
+msgid "Paymenting: the payment failed."
+msgstr "Paymenting: پارەدانەکە سەرکەوتوو نەبوو."
+
+msgid "Paymenting: the payment was refunded to the sender."
+msgstr "Paymenting: پارەکە بۆ نێرەر گەڕێندرایەوە."
+
+msgid "Processing"
+msgstr "لە پرۆسەدایە"
+
+msgid "Received"
+msgstr "وەرگیراو"
+
+msgid "Refresh status"
+msgstr "نوێکردنەوەی دۆخ"
+
+msgid "Refunded"
+msgstr "گەڕێندرایەوە"
+
+msgid "Same as the store"
+msgstr "هەمان زمانی فرۆشگا"
+
+msgid "Secret key"
+msgstr "کلیلی نهێنی"
+
+msgid "Settings"
+msgstr "ڕێکخستنەکان"
+
+msgid "Show the Paymenting logo next to the title"
+msgstr "لۆگۆی Paymenting لە تەنیشت ناونیشانەکە نیشان بدە"
+
+msgid "Shown to the customer at checkout."
+msgstr "لە کاتی تەواوکردنی کڕیندا بە کڕیار نیشان دەدرێت."
+
+msgid "Starts with pk_."
+msgstr "بە pk_ دەست پێدەکات."
+
+msgid "Starts with sk_. Used to check that notifications really come from the gateway. Never shown to anyone."
+msgstr "بە sk_ دەست پێدەکات. بۆ دڵنیابوونەوە بەکاردێت کە ئاگادارکردنەوەکان بەڕاستی لە دەروازەکەوە دێن. هەرگیز بە کەس نیشان نادرێت."
+
+msgid "Status"
+msgstr "دۆخ"
+
+msgid "Status after payment"
+msgstr "دۆخ دوای پارەدان"
+
+msgid "Take the keys from the Paymenting panel → My websites → your site. The site must be approved first."
+msgstr "کلیلەکان لە پانێڵی Paymenting ← ماڵپەڕەکانم ← ماڵپەڕەکەت وەربگرە. سەرەتا دەبێت ماڵپەڕەکە پەسەند کرابێت."
+
+msgid "The API key is not set."
+msgstr "کلیلی API دانەنراوە."
+
+msgid "The amount received is less than the invoice. Please send the rest from the payment page."
+msgstr "بڕی وەرگیراو لە بڕی پسوولەکە کەمترە. تکایە ماوەکەی لە پەڕەی پارەدانەوە بنێرە."
+
+msgid "The gateway URL is not set."
+msgstr "URLی دەروازەکە دانەنراوە."
+
+msgid "The gateway is in maintenance:"
+msgstr "دەروازەکە لە چاککردنەوەدایە:"
+
+msgid "The gateway response could not be read (HTTP %d)."
+msgstr "وەڵامی دەروازەکە نەخوێندرایەوە (HTTP %d)."
+
+msgid "The gateway response was incomplete. Please contact the store."
+msgstr "وەڵامی دەروازەکە ناتەواو بوو. تکایە پەیوەندی بە فرۆشگاکەوە بکە."
+
+msgid "The invoice expires after this time and the order is cancelled. Money that arrives later waits in the panel to be accepted or refunded."
+msgstr "پسوولەکە دوای ئەم ماوەیە بەسەردەچێت و داواکارییەکە هەڵدەوەشێتەوە. ئەو پارەیەی دواتر دەگات لە پانێڵدا چاوەڕێی پەسەندکردن یان گەڕاندنەوە دەبێت."
+
+msgid "The order amount is above the maximum for crypto payment. Please choose another payment method."
+msgstr "بڕی داواکارییەکە لە زۆرترین بڕی ڕێگەپێدراو بۆ پارەدانی کریپتۆ زیاترە. تکایە ڕێگەیەکی تری پارەدان هەڵبژێرە."
+
+msgid "The order amount is below the minimum for crypto payment. Please choose another payment method."
+msgstr "بڕی داواکارییەکە لە کەمترین بڕی ڕێگەپێدراو بۆ پارەدانی کریپتۆ کەمترە. تکایە ڕێگەیەکی تری پارەدان هەڵبژێرە."
+
+msgid "The payment gateway is busy right now. Please try again in a minute."
+msgstr "دەروازەی پارەدان لە ئێستادا سەرقاڵە. تکایە دوای خولەکێک دووبارە هەوڵ بدەرەوە."
+
+msgid "The payment gateway is temporarily unavailable."
+msgstr "دەروازەی پارەدان بە شێوەیەکی کاتی بەردەست نییە."
+
+msgid "This order has no Paymenting invoice."
+msgstr "ئەم داواکارییە هیچ پسوولەیەکی Paymentingی نییە."
+
+msgid "This payment has expired. If you still want the order, you can pay it again."
+msgstr "ئەم پارەدانە بەسەرچووە. ئەگەر هێشتا داواکارییەکەت دەوێت، دەتوانیت دووبارە پارەکەی بدەیت."
+
+msgid "This store currency cannot be paid with crypto."
+msgstr "بەم دراوەی فرۆشگا ناتوانرێت بە کریپتۆ پارە بدرێت."
+
+msgid "Title"
+msgstr "ناونیشان"
+
+msgid "Transaction"
+msgstr "مامەڵە"
+
+msgid "Transaction:"
+msgstr "مامەڵە:"
+
+msgid "Turn on only while troubleshooting. See WooCommerce → Status → Logs (source \"cryptogate\")."
+msgstr "تەنها لە کاتی چارەسەرکردنی کێشەدا چالاکی بکە. سەیری WooCommerce ← دۆخ ← تۆمارەکان بکە (سەرچاوە «cryptogate»)."
+
+msgid "Unknown error from the gateway."
+msgstr "هەڵەیەکی نەناسراو لە دەروازەکەوە."
+
+msgid "Waiting for currency choice"
+msgstr "چاوەڕێی هەڵبژاردنی دراو"
+
+msgid "Waiting for payment"
+msgstr "چاوەڕێی پارەدان"
+
+msgid "We have received your crypto payment and are waiting for network confirmations. You will get another email once it is confirmed."
+msgstr "پارەدانی کریپتۆکەتمان وەرگرت و چاوەڕێی پشتڕاستکردنەوەکانی تۆڕین. کاتێک پشتڕاست کرایەوە ئیمەیڵێکی ترت بۆ دێت."
+
+msgid "We have seen your payment. It is waiting for network confirmations — this page updates when it is confirmed, and you will also get an email."
+msgstr "پارەدانەکەتمان بینی. چاوەڕێی پشتڕاستکردنەوەکانی تۆڕە — کاتێک پشتڕاست کرایەوە ئەم پەڕەیە نوێ دەبێتەوە، هەروەها ئیمەیڵێکیشت بۆ دێت."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL of this store: %s — you do not need to enter it anywhere, the plugin sends it with every payment."
+msgstr "URLی وێبهووکی ئەم فرۆشگایە: %s — پێویست ناکات لە هیچ شوێنێک بینووسیت، پێوەکراوەکە لەگەڵ هەموو پارەدانێکدا دەینێرێت."
+
+msgid "WooCommerce default (Processing, or Completed for virtual downloads)"
+msgstr "بنەڕەتی WooCommerce (لە پرۆسەدایە، یان تەواوبوو بۆ بەرهەمە مەجازی و داگرتنییەکان)"
+
+msgid "Write details to the WooCommerce log"
+msgstr "وردەکارییەکان لە تۆماری WooCommerce بنووسە"
+
+msgid "You are not allowed to do this."
+msgstr "ڕێگەت پێنەدراوە ئەم کارە بکەیت."
+
+msgid "Your crypto payment is confirmed. Thank you!"
+msgstr "پارەدانی کریپتۆکەت پشتڕاست کرایەوە. سوپاس!"
+
+msgid "Your order will be processed once your crypto payment is confirmed."
+msgstr "داواکارییەکەت دوای پشتڕاستکردنەوەی پارەدانی کریپتۆکەت جێبەجێ دەکرێت."
+
+msgid "Your payment has not been confirmed yet. If you have already sent it, confirmation can take a few minutes."
+msgstr "پارەدانەکەت هێشتا پشتڕاست نەکراوەتەوە. ئەگەر پێشتر ناردووتە، لەوانەیە پشتڕاستکردنەوە چەند خولەکێک بخایەنێت."
+
+#. translators: 1: store currency, 2: supported currencies
+msgid "Your store currency (%1$s) is not supported, so this payment method is hidden at checkout. Supported: %2$s."
+msgstr "دراوی فرۆشگاکەت (%1$s) پشتگیری ناکرێت، بۆیە ئەم ڕێگەی پارەدانە لە کاتی تەواوکردنی کڕیندا دەشاردرێتەوە. پشتگیریکراوەکان: %2$s."
+
+msgid "Your store does not use HTTPS. The gateway may refuse its webhook URL; payments are still picked up by the background check every few minutes."
+msgstr "فرۆشگاکەت HTTPS بەکارناهێنێت. لەوانەیە دەروازەکە URLی وێبهووکەکەی ڕەت بکاتەوە؛ بەڵام پارەدانەکان هەر چەند خولەکێک جارێک لە ڕێگەی پشکنینی خۆکاری پشتەوە وەردەگیرێن."
+
+msgid "share of the invoice unknown"
+msgstr "بەشی پسوولەکە نەزانراوە"
+
+
+msgid "Another copy of the Paymenting plugin (an older version in a different folder) is still active. Deactivate and delete it; this version keeps your settings."
+msgstr "وەشانێکی تری پێوەکراوی Paymenting (وەشانێکی کۆنتر لە بوخچەیەکی تردا) هێشتا چالاکە. ناچالاکی بکە و بیسڕەوە؛ ئەم وەشانە ڕێکخستنەکانت دەپارێزێت."
+
+msgid "Documentation"
+msgstr "ڕێنمایی"
+
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting – پارەدان بە دراوی دیجیتاڵی"
+
+msgid "Support"
+msgstr "پشتگیری"
+
+msgid "When a customer pays with cryptocurrency, the order number, order amount and currency, and the customer's name and email address are sent to Paymenting (paymenting.io) to create the payment. The customer then pays on the Paymenting payment page. Paymenting's privacy policy: https://paymenting.io/privacy"
+msgstr "کاتێک کڕیار بە دراوی دیجیتاڵی پارە دەدات، ژمارەی داواکاری، بڕ و دراوی داواکاری، و ناو و ئیمەیڵی کڕیار بۆ دروستکردنی پارەدانەکە دەنێردرێن بۆ Paymenting (paymenting.io). پاشان کڕیار لە پەڕەی پارەدانی Paymenting پارە دەدات. سیاسەتی تایبەتمەندیی Paymenting: https://paymenting.io/privacy"

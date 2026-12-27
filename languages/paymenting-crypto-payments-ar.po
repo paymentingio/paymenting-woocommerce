@@ -1,0 +1,416 @@
+# Arabic translation of Paymenting Crypto Payments
+msgid ""
+msgstr ""
+"Project-Id-Version: Paymenting Crypto Payments 2.3.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n == 0 ? 0 : n == 1 ? 1 : n == 2 ? 2 : n % 100 >= 3 && n % 100 <= 10 ? 3 : n % 100 >= 11 && n % 100 <= 99 ? 4 : 5);\n"
+"X-Domain: paymenting-crypto-payments\n"
+
+#. translators: %s: time difference
+msgid "%s ago"
+msgstr "منذ %s"
+
+#. translators: %s: percentage
+msgid "%s%% of the invoice"
+msgstr "%s%% من الفاتورة"
+
+#. translators: %s: estimated return time
+msgid "(expected back: %s)"
+msgstr "(العودة المتوقعة: %s)"
+
+msgid ", by %s"
+msgstr "، بواسطة %s"
+
+msgid "API key"
+msgstr "مفتاح API"
+
+#. translators: Plugin description
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies in WooCommerce through the Paymenting gateway. Works with both the classic and the block checkout."
+msgstr "اقبل USDT وTRX وBTC وغيرها من العملات الرقمية في WooCommerce عبر بوابة Paymenting. تعمل مع صفحة إتمام الطلب الكلاسيكية وصفحة إتمام الطلب المبنية بالمكوّنات."
+
+msgid "Accept USDT, TRX, BTC and other cryptocurrencies through the Paymenting gateway. The customer pays on a secure Paymenting page and the order is updated automatically."
+msgstr "اقبل USDT وTRX وBTC وغيرها من العملات الرقمية عبر بوابة Paymenting. يدفع العميل على صفحة Paymenting آمنة ويتم تحديث الطلب تلقائياً."
+
+msgid "Accept crypto payments"
+msgstr "قبول المدفوعات بالعملات الرقمية"
+
+msgid "Advanced"
+msgstr "إعدادات متقدمة"
+
+msgid "Amount"
+msgstr "المبلغ"
+
+msgid "Back to the payment page"
+msgstr "العودة إلى صفحة الدفع"
+
+msgid "Check now"
+msgstr "افحص الآن"
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "Confirming on the blockchain"
+msgstr "قيد التأكيد على البلوك تشين"
+
+msgid "Connected to the gateway (site: %s)."
+msgstr "تم الاتصال بالبوابة (الموقع: %s)."
+
+msgid "Connected to the gateway."
+msgstr "تم الاتصال بالبوابة."
+
+msgid "Connection"
+msgstr "الاتصال"
+
+msgid "Could not connect to the gateway:"
+msgstr "تعذّر الاتصال بالبوابة:"
+
+msgid "Could not reach the payment gateway. Please try again in a moment."
+msgstr "تعذّر الوصول إلى بوابة الدفع. يُرجى المحاولة مرة أخرى بعد قليل."
+
+msgid "Cryptocurrency"
+msgstr "العملة الرقمية"
+
+msgid "Customer chooses"
+msgstr "يختار العميل"
+
+msgid "Debug log"
+msgstr "سجل التصحيح"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Enable"
+msgstr "تفعيل"
+
+msgid "Enter the API key and the secret key. Until then the payment method is hidden at checkout."
+msgstr "أدخل مفتاح API والمفتاح السري. وحتى ذلك الحين ستبقى طريقة الدفع مخفية في صفحة إتمام الطلب."
+
+msgid "Every five minutes (Paymenting)"
+msgstr "كل خمس دقائق (Paymenting)"
+
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "Gateway URL"
+msgstr "رابط البوابة"
+
+msgid "Invoice"
+msgstr "الفاتورة"
+
+msgid "Last check"
+msgstr "آخر فحص"
+
+msgid "Late payment — decide in the panel"
+msgstr "دفعة متأخرة — اتخذ القرار في اللوحة"
+
+msgid "Leave as is unless Paymenting support tells you otherwise."
+msgstr "اتركه كما هو ما لم يطلب منك دعم Paymenting غير ذلك."
+
+msgid "Leave on \"Customer chooses\" to let the customer pick any currency enabled for your site."
+msgstr "اتركه على «يختار العميل» ليتمكن العميل من اختيار أي عملة مفعّلة لموقعك."
+
+msgid "Logo"
+msgstr "الشعار"
+
+msgid "No invoice has been created for this order yet."
+msgstr "لم يتم إنشاء فاتورة لهذا الطلب بعد."
+
+msgid "Open in panel"
+msgstr "فتح في اللوحة"
+
+msgid "Open the payment page"
+msgstr "فتح صفحة الدفع"
+
+#. translators: 1: order number, 2: site name
+msgid "Order %1$s at %2$s"
+msgstr "الطلب %1$s في %2$s"
+
+msgid "Order not found."
+msgstr "لم يتم العثور على الطلب."
+
+msgid "Order status once the payment is confirmed on the blockchain."
+msgstr "حالة الطلب بعد تأكيد الدفع على البلوك تشين."
+
+msgid "Paid"
+msgstr "مدفوع"
+
+msgid "Partly paid"
+msgstr "مدفوع جزئياً"
+
+msgid "Pay again"
+msgstr "الدفع مرة أخرى"
+
+msgid "Pay securely with USDT, TRX, BTC and other cryptocurrencies. You will be taken to the Paymenting payment page."
+msgstr "ادفع بأمان باستخدام USDT وTRX وBTC وغيرها من العملات الرقمية. سيتم نقلك إلى صفحة الدفع في Paymenting."
+
+msgid "Pay with crypto"
+msgstr "الدفع بالعملات الرقمية"
+
+msgid "Payment"
+msgstr "الدفع"
+
+msgid "Payment page"
+msgstr "صفحة الدفع"
+
+msgid "Payment page language"
+msgstr "لغة صفحة الدفع"
+
+msgid "Payment window (minutes)"
+msgstr "مهلة الدفع (بالدقائق)"
+
+#. translators: %s: error
+msgid "Paymenting check failed: %s"
+msgstr "فشل فحص Paymenting: %s"
+
+msgid "Paymenting needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "يتطلب Paymenting إضافة WooCommerce. يُرجى تثبيت WooCommerce وتفعيله أولاً."
+
+msgid "Paymenting payment"
+msgstr "دفع Paymenting"
+
+msgid "Paymenting — Crypto"
+msgstr "Paymenting — العملات الرقمية"
+
+#. translators: Plugin name
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting — مدفوعات العملات الرقمية لـ WooCommerce"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: a late payment of %s arrived after the invoice expired. It is not counted yet — accept it at the current rate or refund it in the Paymenting panel."
+msgstr "Paymenting: وصلت دفعة متأخرة بقيمة %s بعد انتهاء صلاحية الفاتورة. لم تُحتسب بعد — اقبلها بسعر الصرف الحالي أو ردّها إلى المرسل من لوحة Paymenting."
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: a new deposit of %1$s reached this order's old payment address (invoice %2$s). It waits to be accepted or refunded in the Paymenting panel; the order status was not changed."
+msgstr "Paymenting: وصل إيداع جديد بقيمة %1$s إلى عنوان الدفع القديم لهذا الطلب (الفاتورة %2$s). وهو بانتظار القبول أو الرد في لوحة Paymenting؛ ولم تتغير حالة الطلب."
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: a repeat deposit of %1$s to this order's payment address was confirmed. Transaction: %2$s — the order status was not changed."
+msgstr "Paymenting: تم تأكيد إيداع متكرر بقيمة %1$s إلى عنوان الدفع لهذا الطلب. المعاملة: %2$s — لم تتغير حالة الطلب."
+
+#. translators: 1: paid amount and currency, 2: expected amount and currency
+msgid "Paymenting: an invoice was paid, but its amount (%1$s) does not match this order (%2$s). The order was not marked as paid — check it by hand."
+msgstr "Paymenting: تم دفع فاتورة، لكن مبلغها (%1$s) لا يطابق هذا الطلب (%2$s). لم يتم تعليم الطلب كمدفوع — يُرجى مراجعته يدوياً."
+
+#. translators: 1: amount with symbol, 2: invoice id
+msgid "Paymenting: another invoice of this already-paid order was also paid (%1$s, invoice %2$s). The customer may have paid twice — check the Paymenting panel."
+msgstr "Paymenting: تم دفع فاتورة أخرى لهذا الطلب المدفوع مسبقاً (%1$s، الفاتورة %2$s). ربما دفع العميل مرتين — راجع لوحة Paymenting."
+
+#. translators: 1: invoice id, 2: amount and currency
+msgid "Paymenting: invoice %1$s created for %2$s. Waiting for the customer to pay."
+msgstr "Paymenting: تم إنشاء الفاتورة %1$s بمبلغ %2$s. في انتظار دفع العميل."
+
+#. translators: 1: amount with symbol, 2: transaction hash
+msgid "Paymenting: payment confirmed — %1$s. Transaction: %2$s"
+msgstr "Paymenting: تم تأكيد الدفع — %1$s. المعاملة: %2$s"
+
+#. translators: %s: amount with symbol
+msgid "Paymenting: payment of %s seen on the blockchain — waiting for network confirmations."
+msgstr "Paymenting: تم رصد دفعة بقيمة %s على البلوك تشين — في انتظار تأكيدات الشبكة."
+
+#. translators: 1: status, 2: amount with symbol
+msgid "Paymenting: status \"%1$s\" received for a repeat deposit of %2$s."
+msgstr "Paymenting: تم استلام الحالة «%1$s» لإيداع متكرر بقيمة %2$s."
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s) and the shortfall was accepted in the Paymenting panel."
+msgstr "Paymenting: أرسل العميل مبلغاً أقل من الفاتورة (%1$s من %2$s) وتم قبول النقص في لوحة Paymenting."
+
+#. translators: 1: received amount with symbol, 2: invoice amount with symbol
+msgid "Paymenting: the customer sent less than the invoice (%1$s of %2$s). Waiting for the rest; the shortfall can also be accepted in the Paymenting panel."
+msgstr "Paymenting: أرسل العميل مبلغاً أقل من الفاتورة (%1$s من %2$s). في انتظار المبلغ المتبقي؛ ويمكن أيضاً قبول النقص في لوحة Paymenting."
+
+#. translators: %s: error message
+msgid "Paymenting: the invoice could not be created — %s"
+msgstr "Paymenting: تعذّر إنشاء الفاتورة — %s"
+
+#. translators: %s: received amount with symbol
+msgid "Paymenting: the invoice expired after a partial payment of %s. Decide in the Paymenting panel whether to accept it."
+msgstr "Paymenting: انتهت صلاحية الفاتورة بعد دفعة جزئية بقيمة %s. قرّر في لوحة Paymenting ما إذا كنت ستقبلها."
+
+msgid "Paymenting: the invoice expired without payment."
+msgstr "Paymenting: انتهت صلاحية الفاتورة دون دفع."
+
+#. translators: 1: amount with symbol, 2: address, 3: refund status
+msgid "Paymenting: the late payment is being refunded to the sender — %1$s to %2$s (status: %3$s)."
+msgstr "Paymenting: جارٍ ردّ الدفعة المتأخرة إلى المرسل — %1$s إلى %2$s (الحالة: %3$s)."
+
+msgid "Paymenting: the late payment was accepted (its current value was not reported)."
+msgstr "Paymenting: تم قبول الدفعة المتأخرة (لم يتم الإبلاغ عن قيمتها الحالية)."
+
+#. translators: 1: fiat value, 2: currency, 3: share of the invoice, 4: rate in USD, 5: who accepted it
+msgid "Paymenting: the late payment was accepted at the current rate — worth %1$s %2$s (%3$s). Rate: %4$s USD%5$s"
+msgstr "Paymenting: تم قبول الدفعة المتأخرة بسعر الصرف الحالي — بقيمة %1$s %2$s (%3$s). السعر: %4$s USD%5$s"
+
+msgid "Paymenting: the order was checked with the gateway."
+msgstr "Paymenting: تم فحص الطلب مع بوابة الدفع."
+
+msgid "Paymenting: the payment failed."
+msgstr "Paymenting: فشل الدفع."
+
+msgid "Paymenting: the payment was refunded to the sender."
+msgstr "Paymenting: تم ردّ المبلغ إلى المرسل."
+
+msgid "Processing"
+msgstr "قيد التنفيذ"
+
+msgid "Received"
+msgstr "المستلَم"
+
+msgid "Refresh status"
+msgstr "تحديث الحالة"
+
+msgid "Refunded"
+msgstr "مُسترد"
+
+msgid "Same as the store"
+msgstr "نفس لغة المتجر"
+
+msgid "Secret key"
+msgstr "المفتاح السري"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Show the Paymenting logo next to the title"
+msgstr "إظهار شعار Paymenting بجانب العنوان"
+
+msgid "Shown to the customer at checkout."
+msgstr "يظهر للعميل في صفحة إتمام الطلب."
+
+msgid "Starts with pk_."
+msgstr "يبدأ بـ pk_."
+
+msgid "Starts with sk_. Used to check that notifications really come from the gateway. Never shown to anyone."
+msgstr "يبدأ بـ sk_. يُستخدم للتحقق من أن الإشعارات صادرة فعلاً من البوابة. لا يُعرض لأي شخص أبداً."
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Status after payment"
+msgstr "الحالة بعد الدفع"
+
+msgid "Take the keys from the Paymenting panel → My websites → your site. The site must be approved first."
+msgstr "احصل على المفاتيح من لوحة Paymenting ← مواقعي ← موقعك. يجب الموافقة على الموقع أولاً."
+
+msgid "The API key is not set."
+msgstr "لم يتم تعيين مفتاح API."
+
+msgid "The amount received is less than the invoice. Please send the rest from the payment page."
+msgstr "المبلغ المستلم أقل من قيمة الفاتورة. يُرجى إرسال المبلغ المتبقي من صفحة الدفع."
+
+msgid "The gateway URL is not set."
+msgstr "لم يتم تعيين رابط البوابة."
+
+msgid "The gateway is in maintenance:"
+msgstr "البوابة قيد الصيانة:"
+
+msgid "The gateway response could not be read (HTTP %d)."
+msgstr "تعذّرت قراءة استجابة البوابة (HTTP %d)."
+
+msgid "The gateway response was incomplete. Please contact the store."
+msgstr "كانت استجابة البوابة غير مكتملة. يُرجى التواصل مع المتجر."
+
+msgid "The invoice expires after this time and the order is cancelled. Money that arrives later waits in the panel to be accepted or refunded."
+msgstr "تنتهي صلاحية الفاتورة بعد هذه المدة ويُلغى الطلب. أما الأموال التي تصل لاحقاً فتبقى في اللوحة بانتظار قبولها أو ردّها."
+
+msgid "The order amount is above the maximum for crypto payment. Please choose another payment method."
+msgstr "مبلغ الطلب أعلى من الحد الأقصى للدفع بالعملات الرقمية. يُرجى اختيار طريقة دفع أخرى."
+
+msgid "The order amount is below the minimum for crypto payment. Please choose another payment method."
+msgstr "مبلغ الطلب أقل من الحد الأدنى للدفع بالعملات الرقمية. يُرجى اختيار طريقة دفع أخرى."
+
+msgid "The payment gateway is busy right now. Please try again in a minute."
+msgstr "بوابة الدفع مشغولة حالياً. يُرجى المحاولة مرة أخرى بعد دقيقة."
+
+msgid "The payment gateway is temporarily unavailable."
+msgstr "بوابة الدفع غير متاحة مؤقتاً."
+
+msgid "This order has no Paymenting invoice."
+msgstr "لا توجد فاتورة Paymenting لهذا الطلب."
+
+msgid "This payment has expired. If you still want the order, you can pay it again."
+msgstr "انتهت صلاحية هذه الدفعة. إذا كنت لا تزال ترغب في الطلب، يمكنك الدفع مرة أخرى."
+
+msgid "This store currency cannot be paid with crypto."
+msgstr "لا يمكن الدفع بعملة هذا المتجر عبر العملات الرقمية."
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Transaction"
+msgstr "المعاملة"
+
+msgid "Transaction:"
+msgstr "المعاملة:"
+
+msgid "Turn on only while troubleshooting. See WooCommerce → Status → Logs (source \"cryptogate\")."
+msgstr "فعّله فقط أثناء استكشاف الأخطاء وإصلاحها. راجع WooCommerce ← الحالة ← السجلات (المصدر «cryptogate»)."
+
+msgid "Unknown error from the gateway."
+msgstr "خطأ غير معروف من البوابة."
+
+msgid "Waiting for currency choice"
+msgstr "في انتظار اختيار العملة"
+
+msgid "Waiting for payment"
+msgstr "في انتظار الدفع"
+
+msgid "We have received your crypto payment and are waiting for network confirmations. You will get another email once it is confirmed."
+msgstr "لقد استلمنا دفعتك بالعملات الرقمية وننتظر تأكيدات الشبكة. ستصلك رسالة بريد إلكتروني أخرى بمجرد تأكيدها."
+
+msgid "We have seen your payment. It is waiting for network confirmations — this page updates when it is confirmed, and you will also get an email."
+msgstr "لقد رصدنا دفعتك، وهي في انتظار تأكيدات الشبكة — سيتم تحديث هذه الصفحة عند تأكيدها، وستصلك أيضاً رسالة بريد إلكتروني."
+
+#. translators: %s: webhook URL
+msgid "Webhook URL of this store: %s — you do not need to enter it anywhere, the plugin sends it with every payment."
+msgstr "رابط Webhook لهذا المتجر: %s — لا حاجة لإدخاله في أي مكان، فالإضافة ترسله مع كل عملية دفع."
+
+msgid "WooCommerce default (Processing, or Completed for virtual downloads)"
+msgstr "الافتراضي في WooCommerce (قيد التنفيذ، أو مكتمل للمنتجات الافتراضية القابلة للتنزيل)"
+
+msgid "Write details to the WooCommerce log"
+msgstr "كتابة التفاصيل في سجل WooCommerce"
+
+msgid "You are not allowed to do this."
+msgstr "غير مسموح لك بتنفيذ هذا الإجراء."
+
+msgid "Your crypto payment is confirmed. Thank you!"
+msgstr "تم تأكيد دفعتك بالعملات الرقمية. شكراً لك!"
+
+msgid "Your order will be processed once your crypto payment is confirmed."
+msgstr "ستتم معالجة طلبك بمجرد تأكيد دفعتك بالعملات الرقمية."
+
+msgid "Your payment has not been confirmed yet. If you have already sent it, confirmation can take a few minutes."
+msgstr "لم يتم تأكيد دفعتك بعد. إذا كنت قد أرسلتها بالفعل، فقد يستغرق التأكيد بضع دقائق."
+
+#. translators: 1: store currency, 2: supported currencies
+msgid "Your store currency (%1$s) is not supported, so this payment method is hidden at checkout. Supported: %2$s."
+msgstr "عملة متجرك (%1$s) غير مدعومة، لذا فإن طريقة الدفع هذه مخفية في صفحة إتمام الطلب. العملات المدعومة: %2$s."
+
+msgid "Your store does not use HTTPS. The gateway may refuse its webhook URL; payments are still picked up by the background check every few minutes."
+msgstr "متجرك لا يستخدم HTTPS. قد ترفض البوابة رابط Webhook الخاص به؛ ومع ذلك يتم رصد المدفوعات عبر الفحص التلقائي في الخلفية كل بضع دقائق."
+
+msgid "share of the invoice unknown"
+msgstr "نسبتها من الفاتورة غير معروفة"
+
+
+msgid "Another copy of the Paymenting plugin (an older version in a different folder) is still active. Deactivate and delete it; this version keeps your settings."
+msgstr "لا تزال نسخة أخرى من إضافة Paymenting (إصدار أقدم في مجلد آخر) مفعّلة. قم بتعطيلها وحذفها؛ تحتفظ هذه النسخة بإعداداتك."
+
+msgid "Documentation"
+msgstr "التوثيق"
+
+msgid "Paymenting Crypto Payments"
+msgstr "Paymenting – مدفوعات العملات الرقمية"
+
+msgid "Support"
+msgstr "الدعم"
+
+msgid "When a customer pays with cryptocurrency, the order number, order amount and currency, and the customer's name and email address are sent to Paymenting (paymenting.io) to create the payment. The customer then pays on the Paymenting payment page. Paymenting's privacy policy: https://paymenting.io/privacy"
+msgstr "عندما يدفع العميل بالعملات الرقمية، يُرسَل رقم الطلب ومبلغ الطلب وعملته واسم العميل وبريده الإلكتروني إلى Paymenting (paymenting.io) لإنشاء عملية الدفع. ثم يدفع العميل في صفحة الدفع الخاصة بـ Paymenting. سياسة الخصوصية لـ Paymenting: https://paymenting.io/privacy"
